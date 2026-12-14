@@ -1,0 +1,351 @@
+{
+  "version": "workflow-library-v2",
+  "templates": [
+    {
+      "id": "checkbox-select-and-submit",
+      "version": "v2",
+      "intent": "select_checkboxes",
+      "description": "Select and click Submit.",
+      "required_slots": [
+        {
+          "name": "targets",
+          "type": "text_list"
+        }
+      ],
+      "capabilities": [
+        "check:target_checkbox",
+        "click:submit_button",
+        "dependency:submit_after_checks"
+      ],
+      "output": "submit_selected_targets",
+      "applicability": [
+        "Start on the public checkbox page with one visible Submit button.",
+        "Each named target identifies one visible checkbox by exact label."
+      ],
+      "recipe": "check_each_target_then_submit_after_all",
+      "source": {
+        "task": "click-checkboxes",
+        "seed": 2,
+        "trace": "runs/miniwob_execution/cases/checkbox-source.json",
+        "replay_instance": "checkbox-source",
+        "data_mode": "train",
+        "trace_sha256": "67e3550db5060fd6b04e35372994be544a0ccb101d4c4739b3dfcf6d46d66f85",
+        "first_screen_sha256": "05654b6ccbd6e21c31bbbd1942dd3e25935166eb6a194a921927245e483233e7"
+      },
+      "example_queries": [
+        "Select the named checkboxes and click Submit.",
+        "Select all the requested items, then press Submit."
+      ]
+    },
+    {
+      "id": "paragraph-word-and-submit",
+      "version": "v2",
+      "intent": "find_word",
+      "description": "Find the word in the paragraph, type that into the textbox and press Submit.",
+      "required_slots": [
+        {
+          "name": "word_index",
+          "type": "positive_int"
+        }
+      ],
+      "capabilities": [
+        "read:paragraph",
+        "input:answer_field",
+        "click:submit_button",
+        "dependency:word_to_answer"
+      ],
+      "output": "submit_paragraph_word",
+      "applicability": [
+        "One visible paragraph, one answer field, and one Submit control."
+      ],
+      "recipe": "bind_paragraph_word",
+      "source": {
+        "task": "find-word",
+        "seed": 100,
+        "trace": "正式设计/初始库来源与模板.json#/templates/1/sources/0",
+        "replay_instance": "find-word-source-100",
+        "data_mode": "train",
+        "trace_sha256": "365223a54644c389a1642084ffd8f22ee6683c5a10eee404d77da1763f25bb87",
+        "first_screen_sha256": "05b8f387c21d9eb6a69e4d9651e2015b0a399f0e0a3fb8929a5a7daa2bccf41f"
+      },
+      "plan": {
+        "version": "tgvp-plan-v2",
+        "slots": {
+          "word_index": {
+            "role": "word_index",
+            "type": "positive_int"
+          }
+        },
+        "steps": [
+          {
+            "id": "read",
+            "action": "read",
+            "role": "paragraph",
+            "inputs": {
+              "index": {
+                "slot": "word_index"
+              }
+            },
+            "outputs": {
+              "word": {
+                "type": "text"
+              }
+            }
+          },
+          {
+            "id": "fill",
+            "action": "input",
+            "role": "answer_field",
+            "inputs": {
+              "text": {
+                "ref": [
+                  "read",
+                  "word"
+                ]
+              }
+            }
+          },
+          {
+            "id": "submit",
+            "action": "click",
+            "role": "submit_button",
+            "after": [
+              "fill"
+            ]
+          }
+        ]
+      },
+      "example_queries": [
+        "Find the requested word in the paragraph, type it into the textbox, and press Submit."
+      ]
+    },
+    {
+      "id": "adjust-spinner-and-submit",
+      "version": "v2",
+      "intent": "adjust_spinner",
+      "description": "Select with the spinner and hit Submit.",
+      "required_slots": [
+        {
+          "name": "target_value",
+          "type": "int"
+        }
+      ],
+      "capabilities": [
+        "read:spinner",
+        "click:spinner_up",
+        "click:spinner_down",
+        "click:submit_button",
+        "dependency:check_each_value"
+      ],
+      "output": "submit_target_value",
+      "applicability": [
+        "One numeric field and the two unit-step arrow controls are visible."
+      ],
+      "recipe": "step_until_target",
+      "source": {
+        "task": "use-spinner",
+        "seed": 100,
+        "trace": "正式设计/初始库来源与模板.json#/templates/2/sources/0",
+        "replay_instance": "use-spinner-source-100",
+        "data_mode": "train",
+        "trace_sha256": "365223a54644c389a1642084ffd8f22ee6683c5a10eee404d77da1763f25bb87",
+        "first_screen_sha256": "c835aff7bd6cf786e360d92aed18015f23be6f7c9ee54576c1b4bf247640e75f"
+      },
+      "plan": {
+        "version": "tgvp-plan-v2",
+        "slots": {
+          "target_value": {
+            "role": "target_value",
+            "type": "int"
+          }
+        },
+        "steps": [
+          {
+            "id": "read",
+            "action": "read",
+            "role": "spinner",
+            "outputs": {
+              "page": {
+                "type": "page_view"
+              }
+            }
+          },
+          {
+            "id": "up",
+            "action": "click",
+            "role": "spinner_up",
+            "outputs": {
+              "page": {
+                "type": "page_view"
+              }
+            },
+            "cases": [
+              {
+                "from": "read",
+                "when": {
+                  "op": "lt",
+                  "args": [
+                    {
+                      "ref": [
+                        "$from",
+                        "page",
+                        "spinner_value"
+                      ]
+                    },
+                    {
+                      "slot": "target_value"
+                    }
+                  ]
+                }
+              },
+              {
+                "from": "up",
+                "when": {
+                  "op": "lt",
+                  "args": [
+                    {
+                      "ref": [
+                        "$from",
+                        "page",
+                        "spinner_value"
+                      ]
+                    },
+                    {
+                      "slot": "target_value"
+                    }
+                  ]
+                },
+                "repeat": true
+              }
+            ]
+          },
+          {
+            "id": "down",
+            "action": "click",
+            "role": "spinner_down",
+            "outputs": {
+              "page": {
+                "type": "page_view"
+              }
+            },
+            "cases": [
+              {
+                "from": "read",
+                "when": {
+                  "op": "gt",
+                  "args": [
+                    {
+                      "ref": [
+                        "$from",
+                        "page",
+                        "spinner_value"
+                      ]
+                    },
+                    {
+                      "slot": "target_value"
+                    }
+                  ]
+                }
+              },
+              {
+                "from": "down",
+                "when": {
+                  "op": "gt",
+                  "args": [
+                    {
+                      "ref": [
+                        "$from",
+                        "page",
+                        "spinner_value"
+                      ]
+                    },
+                    {
+                      "slot": "target_value"
+                    }
+                  ]
+                },
+                "repeat": true
+              }
+            ]
+          },
+          {
+            "id": "submit",
+            "action": "click",
+            "role": "submit_button",
+            "cases": [
+              {
+                "from": "read",
+                "when": {
+                  "op": "eq",
+                  "args": [
+                    {
+                      "ref": [
+                        "$from",
+                        "page",
+                        "spinner_value"
+                      ]
+                    },
+                    {
+                      "slot": "target_value"
+                    }
+                  ]
+                }
+              },
+              {
+                "from": "up",
+                "when": {
+                  "op": "eq",
+                  "args": [
+                    {
+                      "ref": [
+                        "$from",
+                        "page",
+                        "spinner_value"
+                      ]
+                    },
+                    {
+                      "slot": "target_value"
+                    }
+                  ]
+                }
+              },
+              {
+                "from": "down",
+                "when": {
+                  "op": "eq",
+                  "args": [
+                    {
+                      "ref": [
+                        "$from",
+                        "page",
+                        "spinner_value"
+                      ]
+                    },
+                    {
+                      "slot": "target_value"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "additional_sources": [
+        {
+          "task": "use-spinner",
+          "seed": 102,
+          "trace": "正式设计/初始库来源与模板.json#/templates/2/sources/1",
+          "replay_instance": "use-spinner-source-102",
+          "data_mode": "train",
+          "trace_sha256": "365223a54644c389a1642084ffd8f22ee6683c5a10eee404d77da1763f25bb87",
+          "first_screen_sha256": "2ba1d15276eb5f051472162ca704ef985210bfb30dd4c8285bfec2275f093818"
+        }
+      ],
+      "example_queries": [
+        "Set the spinner to the specified number and submit."
+      ]
+    }
+  ],
+  "dsl_version": "tgvp-plan-v2"
+}

@@ -1,0 +1,13 @@
+rule,task,success,n,weight,lower,upper
+Slot-only,click-checkboxes-large,0,25,0.5,0.0,0.18372743381839726
+Slot-only,click-checkboxes-soft,25,25,0.1,0.8162725661816027,1.0
+Slot-only,read-table-2,0,50,0.2,0.0,0.0965219614281691
+Slot-only,search-engine,0,50,0.2,0.0,0.0965219614281691
+original,click-checkboxes-large,25,25,0.5,0.8162725661816027,1.0
+original,click-checkboxes-soft,25,25,0.1,0.8162725661816027,1.0
+original,read-table-2,0,50,0.2,0.0,0.0965219614281691
+original,search-engine,0,50,0.2,0.0,0.0965219614281691
+optimized,click-checkboxes-large,25,25,0.5,0.8162725661816027,1.0
+optimized,click-checkboxes-soft,25,25,0.1,0.8162725661816027,1.0
+optimized,read-table-2,50,50,0.2,0.9034780385718308,1.0
+optimized,search-engine,50,50,0.2,0.9034780385718308,1.0

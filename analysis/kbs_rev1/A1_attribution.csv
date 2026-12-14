@@ -1,0 +1,15 @@
+layer,primary,all_flags,n,avoided,rescued,withheld,gains,losses,net
+L1,invalid_dsl,invalid_dsl,4,0,0,0,0,0,0
+L2,invalid_output,invalid_output,48,29,11,18,11,0,11
+L2,invalid_output,invalid_output|missing_input,9,7,7,0,7,0,7
+L3,incompatible_binding,incompatible_binding,5,3,3,0,3,0,3
+L3,unknown_source,unknown_source,2,1,1,0,2,0,2
+L4,wrong_source,wrong_source,5,5,1,4,1,0,1
+L4,wrong_source,wrong_source|invalid_order|invalid_order|wrong_source|wrong_source,1,0,0,0,0,0,0
+L5,invalid_order,invalid_order|invalid_order,2,0,0,0,0,0,0
+L5,invalid_order,missing_target|invalid_order|invalid_order|missing_target|missing_target,1,1,0,1,0,0,0
+L5,missing_target,missing_target,2,2,1,1,1,0,1
+L5,missing_target,missing_target|missing_target|missing_target,2,2,0,2,0,0,0
+L5,missing_target,missing_target|missing_target|missing_target|missing_target,1,0,0,0,0,0,0
+NA,accepted,,1111,0,0,0,0,0,0
+NA,no_verdict,,7,0,0,0,0,1,-1

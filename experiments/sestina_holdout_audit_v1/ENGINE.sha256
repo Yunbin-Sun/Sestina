@@ -1,0 +1,10 @@
+17b5a8b1045b0f415be2c5be6ced79de8f2ce4361f9f5c247bd8939f4a838874  src/tgvp/miniwob_env.py
+387d99728f50e566fbbc4f80d851c41e07b74d23a2c7ce7ab3febc820b88bd1e  src/tgvp/native_task_catalog.py
+c52202cde85ea3d50527405d9fa7eaa8ba71dd84fe6c0a48b820f986e847c748  src/tgvp/template_retrieval.py
+513629251745d1a74f20840abb5bdc64c880128ada7f046a3dc5d4c2b0382552  src/tgvp/template_planning.py
+7a8f15f34c67d13b108050985af04be16ffb09755736c15a4571564432c1f485  .venv/lib/python3.11/site-packages/miniwob/html/miniwob/use-spinner.html
+a0fdd070c5fda16e644b7962d5c3fe9553bd6ac1421edc8fd9e2b74f237430f3  .venv/lib/python3.11/site-packages/miniwob/html/miniwob/read-table-2.html
+6bc2c629001797b047d540ceac33d967445830cc2e0c4426c40364c726350020  .venv/lib/python3.11/site-packages/miniwob/html/miniwob/search-engine.html
+f7a500a6466bfe8650f8090187c9f798857fc9d61cbd3be08c52931cfe756cba  .venv/lib/python3.11/site-packages/miniwob/html/miniwob/click-checkboxes-large.html
+2cf9530da48c9f87dd84318db17a1a617856e20312237f4964d78eef37a81b60  .venv/lib/python3.11/site-packages/miniwob/html/miniwob/click-checkboxes-soft.html
+db8f489ab947a3194b99e718bce5e59ea9aaf0a3c35410d8c9c79e56e6123d14  .venv/lib/python3.11/site-packages/miniwob/html/core/core.js

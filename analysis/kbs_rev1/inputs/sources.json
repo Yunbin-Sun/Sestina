@@ -1,0 +1,25 @@
+{
+  "files": {
+    "paper_polished/TGVP-reproduction.zip": "47288af75d136adff6fd5f1c3265879b96edfcae2414cdb052de01088d8b7ef8",
+    "paper_polished/sestina/analysis/extension/arms.csv": "a0cd568007e2c1833de871187c865d4c8cc745f7f9c0a676371f1f0976ae80f2",
+    "paper_polished/sestina/analysis/extension/c_memory.csv": "84d95d37fbf5360926cb48491ac55ba671a4de7bbce46d922fa5a678ff3ee7f0",
+    "paper_polished/sestina/analysis/extension/c_refine.csv": "a9afb72ba8d5dfb7e03626026d4fd28d3de6319dcfc615afa18ae9e7e8fc1672",
+    "paper_polished/sestina/analysis/extension/c_refine_matches.csv": "abe3cab0312bb4401b3dca479487991eeb4d98404e5310fae4ccaf753817d393",
+    "paper_polished/sestina/analysis/extension/paired.csv": "76cec5bb131dc735d21985dd7165613fc69a5a5d71b7a70e055b3e6df15e95df",
+    "paper_polished/sestina/analysis/offline/L4_cases.csv": "5bfe085b9ebe30a2568b859b03640981f623323c4b0c13108d5bc83a96e23945",
+    "paper_polished/sestina/analysis/offline/L4_decisions.csv": "fc3e0adc04a9e6ce84f4fb24517e760cc4c7210652dc1c5dd54b764c3aebf815",
+    "paper_polished/sestina/analysis/offline/PSE_examples.csv": "014d8effd7f3a8411f7f15276917ffce2047bff012ca636009d719b00cf28f32",
+    "paper_polished/sestina/analysis/offline/PSE_items.csv": "655784254eafa08d7b3f99a00469b703b376e3e65869700561b362da43c92b5a",
+    "paper_polished/sestina/analysis/offline/PSE_summary.csv": "ba7b3775095fbceecf09ee851176f09ad27d4dc96e5c3b9f7261f188b87c7195",
+    "paper_polished/sestina/analysis/offline/extended_validation.csv": "1fa5f1a35e5f7a1d3439cf4d9475df2c9504f694ad1809a47d6d66c4c8653b09",
+    "paper_polished/sestina/analysis/offline/paired_validation.csv": "ef4ad813ca56541155395d0d28ecc086154e30699e0ea0b7fd8b8dc390add38b",
+    "paper_polished/sestina/analysis/offline/plan_features.csv": "b5932d7083184aea10eeff300fdde10528441f3abdef219f6b13619dfa1f966a",
+    "runs/formal_four_experiment_statistics.rLRki1/main_positions.json": "c1207c221aeea503c2d4141b728b338aa2fd5d7c0507d8e5b7f3b870ff44e813",
+    "runs/formal_four_experiment_statistics.rLRki1/replication_positions.json": "d66fbc8e6ab5a9b2beb21512ac6136529253d9f8ac57eb450e5d164d8ef29c5a",
+    "runs/formal_four_experiment_statistics.rLRki1/requests.csv": "48a25a26b1b337f2b2a0a01cd33b1ea53c2c303ab2cbc5ec477166bdcdd56cde",
+    "runs/openapps_transfer_panel_20261202/frozen-protocol.json": "60c0e51ddb150557addf2a53aac552a0450164a36560b6381fc4c99ac33edb63"
+  },
+  "n_files": 52783,
+  "phase": "6d85785929541b96dfc3acf8f1bee3839f97c4d1c59c7249b981e400c134f414",
+  "source_inventory_sha256": "fa339fe1dc8c5a78f41c515cc7603622ac5e22b7d438fb9fb4883cbe1d2170fc"
+}

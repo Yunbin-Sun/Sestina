@@ -1,0 +1,509 @@
+{
+  "panel": "KBS MiniWoB++ M-A",
+  "sampling": {
+    "seed": 20261208,
+    "existing_test_pool": "Frozen 60 main and 12 replication instances, test mode.",
+    "checkbox_rule": "Within each task, sort the pool by ascending seed. Build the original 1-5, 6-10, 11+ reference-action strata in that order. Shuffle each stratum with one Python random.Random(f\"{seed}/{task}\") per task. Draw round-robin across nonempty strata, largest pool first, ties in layer order, until five (3+2 per task).",
+    "other_existing": "Take all historical test instances in the three remaining task types.",
+    "new_rule": "Table and Search: scan seeds from 7000 upward. Spinner: scan 6011 (+6), 6012 (-1), 6022 (-2) in that order. Skip occupied (task, data_mode, seed) and (family, public first-screen SHA-256), including earlier selected candidates. Take the first 6, 6 and 2, respectively, before template retrieval.",
+    "independence": {
+      "excluded_start_ids": 77,
+      "historical_instances": 72,
+      "unique_panel_screens": 40,
+      "panel_exclusion_overlaps": 0,
+      "new_historical_overlaps": 0
+    }
+  },
+  "instances": [
+    {
+      "instance_id": "click-checkboxes-large-test-6007",
+      "task": "click-checkboxes-large",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "checkbox-select-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "checkbox-select-and-submit": "374540329506949961/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "7191a9855cefdf408e0c3d9424c687db7b30c6b11e122563863e4e6b6e6ddd2f"
+    },
+    {
+      "instance_id": "click-checkboxes-large-test-6009",
+      "task": "click-checkboxes-large",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "checkbox-select-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "checkbox-select-and-submit": "99027405214630829/125000000000000000"
+        }
+      },
+      "first_screen_sha256": "2d96e5755eaaa8baa5f5a7e49f120919bcc67b74834a10c3bf7ea147d77c27a6"
+    },
+    {
+      "instance_id": "click-checkboxes-large-test-6014",
+      "task": "click-checkboxes-large",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "checkbox-select-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "checkbox-select-and-submit": "380354419136838209/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "8e191f6c300c3cfb03659698f3eab18070b6badc4aab2f17c87a4898a3564780"
+    },
+    {
+      "instance_id": "click-checkboxes-large-test-6027",
+      "task": "click-checkboxes-large",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "checkbox-select-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "checkbox-select-and-submit": "380032502367922079/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "3bef7d505e1e1eec2532257e68ab9a4dc9fe6eee838e118f3a1a5177e5ccdcf9"
+    },
+    {
+      "instance_id": "click-checkboxes-large-test-6045",
+      "task": "click-checkboxes-large",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "checkbox-select-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "checkbox-select-and-submit": "185728887576901/244140625000000"
+        }
+      },
+      "first_screen_sha256": "e4c63e8ca1773f9d2b99fd3f2867d6652e6ad27842cd2640eb657741245d8c9f"
+    },
+    {
+      "instance_id": "click-checkboxes-soft-test-6007",
+      "task": "click-checkboxes-soft",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "unrecognized_instruction",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "df933cf7cf22e969329928fcf46d485c13b7bfa6cc091ff1df6b28f4b4057363"
+    },
+    {
+      "instance_id": "click-checkboxes-soft-test-6010",
+      "task": "click-checkboxes-soft",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "unrecognized_instruction",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "e310cc3dc49daddf3a4aec96359791b198659efdeaecc41c59af830933c0a61d"
+    },
+    {
+      "instance_id": "click-checkboxes-soft-test-6012",
+      "task": "click-checkboxes-soft",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "unrecognized_instruction",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "3f2c67ea20dd83f700e55b33c58b4d05cb66d3a8450d68a08e5260858a2ea843"
+    },
+    {
+      "instance_id": "click-checkboxes-soft-test-6014",
+      "task": "click-checkboxes-soft",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "unrecognized_instruction",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "8a85aaeae485f0c6cd156bad803e3e36829f642a9e16c22607385cda9bda7d3c"
+    },
+    {
+      "instance_id": "click-checkboxes-soft-test-6032",
+      "task": "click-checkboxes-soft",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "unrecognized_instruction",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "43ff929ad28f356dae19d9a29f63851b14b5e0ddbaadb512daa73156ce04b1f4"
+    },
+    {
+      "instance_id": "read-table-2-test-6000",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "ecd0579c08b8da0da15de380c07b7e6f4a69e916baabb84d1885ed77ea35d578"
+    },
+    {
+      "instance_id": "read-table-2-test-6001",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "08a2767603e303a27961e51a16ba903aecb98779388a39b272796c40c83b4140"
+    },
+    {
+      "instance_id": "read-table-2-test-6002",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "14bd520786a54e1952d99cafc94fd948625148e6ef8c643d24711ac6fa3422f5"
+    },
+    {
+      "instance_id": "read-table-2-test-6003",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "2865ae7dd4cf069f1b8914f2478a5a02756aaa431b92117ea27ccbba07eb9919"
+    },
+    {
+      "instance_id": "read-table-2-test-7000",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "e1677a8b93d26e7d9f4ea17035c2a27f6c1268dd04f7b68868827527c794c82c"
+    },
+    {
+      "instance_id": "read-table-2-test-7001",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "9cafa34f4f3fabbaaca94a33b8a2a90f39473fe8df0d5bf63ee42853969843b2"
+    },
+    {
+      "instance_id": "read-table-2-test-7002",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "d4d634780111d774735a02ba78d01ecb1c2b60ee5dc30d496440abb6a86b0ba9"
+    },
+    {
+      "instance_id": "read-table-2-test-7003",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "f8e104e236328e800e19e06ce3f7b3ca9d57e225978e7d56a319a50bd7022f28"
+    },
+    {
+      "instance_id": "read-table-2-test-7004",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "745191dca22ee3d963e53e0c47a69ced89011c08e14b0960d7b707c3e150484e"
+    },
+    {
+      "instance_id": "read-table-2-test-7005",
+      "task": "read-table-2",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "below_threshold",
+        "candidate_scores": {
+          "paragraph-word-and-submit": "153724095352177291/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "428fc19448a17a0f4897ff099e81481fc1236f04ac71f53985ac881ca1ebae60"
+    },
+    {
+      "instance_id": "search-engine-test-6000",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "84bb0329b16b1c6a7dbe870e0f4006e8a6826873a619e191a71684dd69388288"
+    },
+    {
+      "instance_id": "search-engine-test-6001",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "fec0f980bf61c7f810dd9a03bc77148a1520335eac74a9be0d1d837a3056646b"
+    },
+    {
+      "instance_id": "search-engine-test-6002",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "4ca8c4ab25cb0a0d48b2b5ecb8e09030059955d08fafd0d878120701b22c8b01"
+    },
+    {
+      "instance_id": "search-engine-test-6003",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "585862d29c35c45b7a4ee2ca32ebf41754733988ed18d121266aee9f523f23ba"
+    },
+    {
+      "instance_id": "search-engine-test-7001",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "a520538aa495acbe0f1c1607dfee6398e974205c303e6d65743b0dedcfd04f47"
+    },
+    {
+      "instance_id": "search-engine-test-7002",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "986ac6f1eda88112c690561f02c4bdae9c1e60e5f08babee0462f3eef19ffd29"
+    },
+    {
+      "instance_id": "search-engine-test-7003",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "a804b8f720affb4e7787eab5867494c2bad256f8e9851e30056a0f03f2b6218d"
+    },
+    {
+      "instance_id": "search-engine-test-7004",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "07ff073bda80850a2a27d8c4f3c3e027d581340e904d0905f0303635ae734c80"
+    },
+    {
+      "instance_id": "search-engine-test-7005",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "29c854a584074bc1a4fe21d5c43901e6b310cc198bf2ccce3ad402f01248d40a"
+    },
+    {
+      "instance_id": "search-engine-test-7006",
+      "task": "search-engine",
+      "routing": {
+        "assignment": "fallback",
+        "selected_template_id": null,
+        "fallback_code": "no_applicable_template",
+        "candidate_scores": {}
+      },
+      "first_screen_sha256": "e7f4408a797b55016e5ad457d0790ce368dda73b30458c64ef05130913a2b675"
+    },
+    {
+      "instance_id": "use-spinner-test-6000",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "242213024473118881/250000000000000000"
+        }
+      },
+      "first_screen_sha256": "f5eb45e3b9a4f70049e3159c34aa58da78faff00117fb90b8b7664a731bde6f8"
+    },
+    {
+      "instance_id": "use-spinner-test-6001",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "121094184540291191/125000000000000000"
+        }
+      },
+      "first_screen_sha256": "cf6a58a70e975d1b2e4e7c354bc51d05d0f6c3d1deb58cdc24adc9220805ddf2"
+    },
+    {
+      "instance_id": "use-spinner-test-6003",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "29790703474955003/31250000000000000"
+        }
+      },
+      "first_screen_sha256": "c6e96c1e9e77e245b31bb9ea21840b64a814fcb19183948786dda179612d5a9d"
+    },
+    {
+      "instance_id": "use-spinner-test-6004",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "477854290127399189/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "7847b4566ac6ae33ffb79dbb1e7b3695b96c06e785bc44c19354c74eaa6fa430"
+    },
+    {
+      "instance_id": "use-spinner-test-6005",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "480216305732901323/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "b53a35affdf15a750abd4e2fbb24616b8ded7d3eead9faad13d28ccf2b58a06f"
+    },
+    {
+      "instance_id": "use-spinner-test-6006",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "96044100425240113/100000000000000000"
+        }
+      },
+      "first_screen_sha256": "ef5eca792a01b5822531bdaf7c5e4ed6a8f37f7f4f12d72c7a5e4b5ffb091d13"
+    },
+    {
+      "instance_id": "use-spinner-test-6008",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "472918469945294507/500000000000000000"
+        }
+      },
+      "first_screen_sha256": "379e6214824c301ee817094ad902b66286f264baa18554630daef16ba2d46267"
+    },
+    {
+      "instance_id": "use-spinner-test-6009",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "118973958940733777/125000000000000000"
+        }
+      },
+      "first_screen_sha256": "371a3b492e7ddde6f31b3842554e53ef116ffc082184aac132674255c015e738"
+    },
+    {
+      "instance_id": "use-spinner-test-6011",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "236796777466681129/250000000000000000"
+        }
+      },
+      "first_screen_sha256": "807e7e2e13033bb3a54b672043e0b21353cf23476f63b37d1365f1314d9b790b"
+    },
+    {
+      "instance_id": "use-spinner-test-6012",
+      "task": "use-spinner",
+      "routing": {
+        "assignment": "hit",
+        "selected_template_id": "adjust-spinner-and-submit",
+        "fallback_code": null,
+        "candidate_scores": {
+          "adjust-spinner-and-submit": "119986945594614809/125000000000000000"
+        }
+      },
+      "first_screen_sha256": "7d1de4a90c7ff182ab112b5c3d9dfb5192a4bd3bc1d0a2dd4d3124441c7aa5a5"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+﻿model,environment,branch,slots,first_latched,delivered,delivered_identical_to_first,native_success,both_raw,changed_raw,not_delivered,gained_lenient,lost_lenient,net_lenient,changed_class_both_valid_lenient,gained_strict,lost_strict,net_strict,changed_class_both_valid_strict,first_interpretable,delivered_interpretable,gained_interpretability,lost_interpretability,net_interpretability,peer_contrast_gain,peer_contrast_loss,peer_contrast_both_success,peer_contrast_both_failure,peer_contrast_mixed,peer_contrast_unmatched,disjoint_contrast_gain,disjoint_contrast_loss,disjoint_contrast_both_success,disjoint_contrast_both_failure,disjoint_contrast_mixed,disjoint_contrast_unmatched,native_wins_vs_free,native_losses_vs_free,native_ties_vs_free,native_net_wins_vs_free,native_rate_delta_vs_free
+M1,miniwob,all,600,599,598,434,498,598,164,2,0,0,0,116,0,0,0,116,594,594,0,0,0,0,96,66,0,0,2,0,61,55,0,0,48,1,101,498,-100,-0.16666666666666666
+M1,miniwob,kept_first_draft,374,374,374,374,374,374,0,0,0,0,0,0,0,0,0,0,374,374,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,373,1,0.00267379679144385
+M1,miniwob,adopted_revision,164,164,164,0,68,164,164,0,0,0,0,116,0,0,0,116,164,164,0,0,0,0,96,66,0,0,2,0,61,55,0,0,48,0,96,68,-96,-0.5853658536585366
+M1,miniwob,parse_failed,60,60,60,60,56,60,0,0,0,0,0,0,0,0,0,0,56,56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,57,-3,-0.05
+M1,miniwob,no_decision,2,1,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,-2,-1.0
+M2,miniwob,all,600,600,600,598,600,600,2,0,0,0,0,2,0,0,0,2,600,600,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,3,0,597,3,0.005
+M2,miniwob,kept_first_draft,592,592,592,592,592,592,0,0,0,0,0,0,0,0,0,0,592,592,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,589,3,0.005067567567567568
+M2,miniwob,adopted_revision,2,2,2,0,2,2,2,0,0,0,0,2,0,0,0,2,2,2,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,0,2,0,0.0
+M2,miniwob,parse_failed,6,6,6,6,6,6,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0.0
+M2,miniwob,no_decision,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,

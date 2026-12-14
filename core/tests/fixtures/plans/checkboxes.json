@@ -1,0 +1,14 @@
+{
+  "version": "tgvp-plan-v1",
+  "slots": {
+    "a_label": {"role": "checkbox_label", "type": "text", "value": "A"},
+    "b_label": {"role": "checkbox_label", "type": "text", "value": "B"},
+    "c_label": {"role": "checkbox_label", "type": "text", "value": "C"}
+  },
+  "steps": [
+    {"id": "a", "action": "check", "role": "target_checkbox", "inputs": {"label": {"slot": "a_label"}}},
+    {"id": "b", "action": "check", "role": "target_checkbox", "inputs": {"label": {"slot": "b_label"}}},
+    {"id": "c", "action": "check", "role": "target_checkbox", "inputs": {"label": {"slot": "c_label"}}},
+    {"id": "submit", "action": "click", "role": "submit_button", "after": ["a", "b", "c"]}
+  ]
+}

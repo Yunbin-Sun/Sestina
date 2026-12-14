@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6-luna",
+  "default_temperature": 0.7,
+  "temperatures": [0.2, 0.7, 1.0],
+  "service_tier": "default",
+  "reasoning_effort": "none",
+  "max_completion_tokens": 2048,
+  "timeout_seconds": 8,
+  "stage_limits_usd": {
+    "development": "3",
+    "main": "32",
+    "replication": "5"
+  },
+  "rates": {
+    "version": "luna-standard-2026-11-21",
+    "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "input_per_million": "0.10",
+    "cache_read_per_million": "0.01",
+    "cache_write_per_million": "0.125",
+    "output_per_million": "0.50"
+  }
+}

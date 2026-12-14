@@ -1,0 +1,2 @@
+# Frozen artifacts include mixed LF and CRLF. Preserve every original byte.
+* -text

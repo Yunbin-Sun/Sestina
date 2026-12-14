@@ -1,0 +1,47 @@
+{
+  "slots": {
+    "word_index": {
+      "role": "word_index",
+      "type": "positive_int"
+    }
+  },
+  "steps": [
+    {
+      "action": "read",
+      "id": "read",
+      "inputs": {
+        "index": {
+          "slot": "word_index"
+        }
+      },
+      "outputs": {
+        "word": {
+          "type": "text"
+        }
+      },
+      "role": "paragraph"
+    },
+    {
+      "action": "input",
+      "id": "fill",
+      "inputs": {
+        "text": {
+          "ref": [
+            "read",
+            "word"
+          ]
+        }
+      },
+      "role": "answer_field"
+    },
+    {
+      "action": "click",
+      "after": [
+        "fill"
+      ],
+      "id": "submit",
+      "role": "submit_button"
+    }
+  ],
+  "version": "tgvp-plan-v2"
+}

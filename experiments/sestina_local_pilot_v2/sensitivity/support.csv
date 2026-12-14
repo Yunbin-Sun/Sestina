@@ -1,0 +1,13 @@
+rule,scope,n,covered,fallback,match,reject,BA
+Slot-only,as_sampled,150,25,125,0.0,0.2,0.1
+Slot-only,equal_negative_strata,150,25,125,0.0,0.3333333333333333,0.16666666666666666
+Slot-only,one_per_profile,77,25,52,0.0,0.019230769230769232,0.009615384615384616
+Slot-only,unseen_profiles_only,75,25,50,0.0,0.0,0.0
+original,as_sampled,150,25,125,1.0,0.2,0.6
+original,equal_negative_strata,150,25,125,1.0,0.3333333333333333,0.6666666666666666
+original,one_per_profile,77,25,52,1.0,0.019230769230769232,0.5096153846153846
+original,unseen_profiles_only,75,25,50,1.0,0.0,0.5
+optimized,as_sampled,150,25,125,1.0,1.0,1.0
+optimized,equal_negative_strata,150,25,125,1.0,1.0,1.0
+optimized,one_per_profile,77,25,52,1.0,1.0,1.0
+optimized,unseen_profiles_only,75,25,50,1.0,1.0,1.0

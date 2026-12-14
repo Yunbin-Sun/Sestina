@@ -1,0 +1,20 @@
+{
+  "extension": {
+    "function": "source_issues",
+    "line": 81,
+    "removed": "issues.append(ValidationIssue('wrong_source', 'error', ref_path, node.id, {'source_step': read.id if read else None, 'source_label': actual if isinstance(actual, str) else None, 'expected_label': binding.source_label, 'expected_output': binding.source_port, 'expected_record': dict(binding.record), 'target_label': binding.target_label}))",
+    "source_sha256": "32e6a5fb0bfa1c50711f2d3bc5c06218693213d1a42d75bc5fffb75ebc68b9d9"
+  },
+  "mini": {
+    "function": "validate_port_plan",
+    "line": 305,
+    "removed": "report('wrong_source', f'{path}/text/ref/0', step_id, source_label=source_label, target_label=label, source_label_path=f'{positions[edge.source]}/inputs/label', **reference_evidence(edge, f'{path}/text'))",
+    "source_sha256": "136560020dfe8b982d9740b7befda9d3bad24e0c85f8ce8f5f0677bd1490d8b8"
+  },
+  "original": {
+    "function": "validate",
+    "line": 253,
+    "removed": "issues.append(ValidationIssue('wrong_source', 'error', f'{path}/text', step.id, {'expected_label': expected, **selectors}))",
+    "source_sha256": "3c69d5bfe6de347699ebb1daaebef4023eaffde28714219b6f5cd3fed01b3dc9"
+  }
+}

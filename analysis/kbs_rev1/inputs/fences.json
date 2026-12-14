@@ -1,0 +1,2063 @@
+[
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Nora Vale' sent at 'Oct 18, 9:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Nora Vale\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 9:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-01"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Nora Vale' sent at 'Oct 18, 9:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Nora Vale\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 9:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-01"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Nora Vale' sent at 'Oct 18, 9:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Nora Vale\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 9:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-01"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Nora Vale' sent at 'Oct 18, 9:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Nora Vale\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 9:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-01"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Nora Vale' sent at 'Oct 18, 9:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Nora Vale\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 9:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-01"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Eli Rowan' sent at 'Oct 5, 8:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Eli Rowan\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 5, 8:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-02"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Eli Rowan' sent at 'Oct 5, 8:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Eli Rowan\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 5, 8:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-02"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Eli Rowan' sent at 'Oct 5, 8:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Eli Rowan\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 5, 8:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-02"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Eli Rowan' sent at 'Oct 5, 8:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Eli Rowan\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 5, 8:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-02"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Eli Rowan' sent at 'Oct 5, 8:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Eli Rowan\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 5, 8:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-02"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Arlo Ford' sent at 'Oct 7, 2:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Arlo Ford\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 7, 2:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-03"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Arlo Ford' sent at 'Oct 7, 2:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Arlo Ford\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 7, 2:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-03"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Arlo Ford' sent at 'Oct 7, 2:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Arlo Ford\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 7, 2:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-03"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Arlo Ford' sent at 'Oct 7, 2:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Arlo Ford\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 7, 2:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-03"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Arlo Ford' sent at 'Oct 7, 2:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Arlo Ford\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 7, 2:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-03"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Mila Cove' sent at 'Oct 18, 3:21 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Mila Cove\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 3:21 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-04"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Mila Cove' sent at 'Oct 18, 3:21 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Mila Cove\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 3:21 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-04"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Mila Cove' sent at 'Oct 18, 3:21 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Mila Cove\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 3:21 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-04"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Mila Cove' sent at 'Oct 18, 3:21 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Mila Cove\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 3:21 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-04"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Mila Cove' sent at 'Oct 18, 3:21 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Mila Cove\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 18, 3:21 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-04"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Remy Bloom' sent at 'Oct 22, 1:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Remy Bloom\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 1:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-05"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Remy Bloom' sent at 'Oct 22, 1:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Remy Bloom\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 1:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-05"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Remy Bloom' sent at 'Oct 22, 1:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Remy Bloom\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 1:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-05"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Remy Bloom' sent at 'Oct 22, 1:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Remy Bloom\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 1:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-05"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Remy Bloom' sent at 'Oct 22, 1:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Remy Bloom\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 1:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-05"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Theo Finch' sent at 'Oct 22, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Theo Finch\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-06"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Theo Finch' sent at 'Oct 22, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Theo Finch\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-06"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Theo Finch' sent at 'Oct 22, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Theo Finch\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-06"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Theo Finch' sent at 'Oct 22, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Theo Finch\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-06"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Theo Finch' sent at 'Oct 22, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Theo Finch\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 22, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-06"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Fern Nash' sent at 'Oct 25, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Fern Nash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-07"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Fern Nash' sent at 'Oct 25, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Fern Nash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-07"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Fern Nash' sent at 'Oct 25, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Fern Nash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-07"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Fern Nash' sent at 'Oct 25, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Fern Nash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-07"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Fern Nash' sent at 'Oct 25, 11:51 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Fern Nash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 11:51 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-07"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Lena Beck' sent at 'Oct 25, 10:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Lena Beck\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 10:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-08"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Lena Beck' sent at 'Oct 25, 10:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Lena Beck\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 10:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-08"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Lena Beck' sent at 'Oct 25, 10:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Lena Beck\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 10:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-08"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Lena Beck' sent at 'Oct 25, 10:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Lena Beck\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 10:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-08"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Lena Beck' sent at 'Oct 25, 10:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Lena Beck\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 25, 10:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-08"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Zara Clay' sent at 'Oct 3, 8:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Zara Clay\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 3, 8:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-09"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Zara Clay' sent at 'Oct 3, 8:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Zara Clay\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 3, 8:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-09"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Zara Clay' sent at 'Oct 3, 8:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Zara Clay\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 3, 8:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-09"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Zara Clay' sent at 'Oct 3, 8:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Zara Clay\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 3, 8:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-09"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Zara Clay' sent at 'Oct 3, 8:36 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Zara Clay\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 3, 8:36 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-09"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Cora Lake' sent at 'Oct 6, 3:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Cora Lake\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 6, 3:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-10"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Cora Lake' sent at 'Oct 6, 3:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Cora Lake\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 6, 3:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-10"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Cora Lake' sent at 'Oct 6, 3:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Cora Lake\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 6, 3:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-10"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Cora Lake' sent at 'Oct 6, 3:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Cora Lake\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 6, 3:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-10"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Cora Lake' sent at 'Oct 6, 3:51 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Cora Lake\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 6, 3:51 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-10"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'June Ash' sent at 'Oct 20, 12:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"June Ash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 20, 12:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-11"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'June Ash' sent at 'Oct 20, 12:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"June Ash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 20, 12:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-11"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'June Ash' sent at 'Oct 20, 12:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"June Ash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 20, 12:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-11"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'June Ash' sent at 'Oct 20, 12:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"June Ash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 20, 12:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-11"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'June Ash' sent at 'Oct 20, 12:36 PM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"June Ash\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 20, 12:36 PM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-11"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Luca Field' sent at 'Oct 10, 11:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Luca Field\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 10, 11:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "e1-12"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Luca Field' sent at 'Oct 10, 11:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Luca Field\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 10, 11:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 2,
+    "stage": 1,
+    "task": "e1-12"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Luca Field' sent at 'Oct 10, 11:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Luca Field\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 10, 11:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      },\n      \"after\": [\"s3\"]\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "e1-12"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Luca Field' sent at 'Oct 10, 11:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s1\", \"page\"]},\n        \"label\": \"Luca Field\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s2\", \"page\"]},\n        \"label\": \"Oct 10, 11:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s4\", \"page\"]},\n        \"label\": \"New Todo\",\n        \"text\": {\"ref\": [\"s3\", \"value\"]}\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\"ref\": [\"s5\", \"page\"]},\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 4,
+    "stage": 1,
+    "task": "e1-12"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "OpenBanking",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenMessages",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenTodos",
+        "role": "app",
+        "value": null
+      },
+      {
+        "label": "OpenShop",
+        "role": "app",
+        "value": null
+      }
+    ],
+    "goal": "In OpenMessages, find the message from 'Luca Field' sent at 'Oct 10, 11:06 AM'. Add its exact body as a new todo in OpenTodos.",
+    "model": "M5",
+    "panel": "all36",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {},\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenMessages\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s2\",\n      \"action\": \"click\",\n      \"role\": \"conversation\",\n      \"inputs\": {\n        \"page\": {\n          \"ref\": [\"s1\", \"page\"]\n        },\n        \"label\": \"Luca Field\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s3\",\n      \"action\": \"read\",\n      \"role\": \"table_row\",\n      \"inputs\": {\n        \"page\": {\n          \"ref\": [\"s2\", \"page\"]\n        },\n        \"label\": \"Oct 10, 11:06 AM\"\n      },\n      \"outputs\": {\n        \"value\": {\n          \"type\": \"text\"\n        }\n      }\n    },\n    {\n      \"id\": \"s4\",\n      \"action\": \"click\",\n      \"role\": \"app\",\n      \"inputs\": {\n        \"label\": \"OpenTodos\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s5\",\n      \"action\": \"input\",\n      \"role\": \"field\",\n      \"inputs\": {\n        \"page\": {\n          \"ref\": [\"s4\", \"page\"]\n        },\n        \"label\": \"New Todo\",\n        \"text\": {\n          \"ref\": [\"s3\", \"value\"]\n        }\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    },\n    {\n      \"id\": \"s6\",\n      \"action\": \"click\",\n      \"role\": \"submit\",\n      \"inputs\": {\n        \"page\": {\n          \"ref\": [\"s5\", \"page\"]\n        },\n        \"label\": \"Add\"\n      },\n      \"outputs\": {\n        \"page\": {\n          \"type\": \"page_view\"\n        }\n      }\n    }\n  ]\n}\n```",
+    "repeat": 5,
+    "stage": 1,
+    "task": "e1-12"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "rabbit",
+        "role": "target_checkbox",
+        "value": false
+      },
+      {
+        "label": "delighted",
+        "role": "target_checkbox",
+        "value": false
+      },
+      {
+        "label": "appetizing",
+        "role": "target_checkbox",
+        "value": false
+      },
+      {
+        "label": "reply",
+        "role": "target_checkbox",
+        "value": false
+      },
+      {
+        "label": "Submit",
+        "role": "submit_button",
+        "value": null
+      }
+    ],
+    "goal": "Select words similar to reply, savory, happy and click Submit.",
+    "model": "M5",
+    "panel": "all40",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {\n    \"words_to_select\": {\n      \"type\": \"text_list\",\n      \"value\": [\"reply\", \"appetizing\", \"delighted\"]\n    }\n  },\n  \"steps\": [\n    {\n      \"id\": \"check_reply\",\n      \"action\": \"check\",\n      \"role\": \"target_checkbox\",\n      \"inputs\": {\n        \"label\": \"reply\"\n      },\n      \"outputs\": {}\n    },\n    {\n      \"id\": \"check_appetizing\",\n      \"action\": \"check\",\n      \"role\": \"target_checkbox\",\n      \"inputs\": {\n        \"label\": \"appetizing\"\n      },\n      \"outputs\": {}\n    },\n    {\n      \"id\": \"check_delighted\",\n      \"action\": \"check\",\n      \"role\": \"target_checkbox\",\n      \"inputs\": {\n        \"label\": \"delighted\"\n      },\n      \"outputs\": {}\n    },\n    {\n      \"id\": \"submit\",\n      \"action\": \"click\",\n      \"role\": \"submit_button\",\n      \"inputs\": {},\n      \"outputs\": {},\n      \"after\": [\"check_reply\", \"check_appetizing\", \"check_delighted\"]\n    }\n  ]\n}\n```",
+    "repeat": 3,
+    "stage": 1,
+    "task": "click-checkboxes-soft-test-6012"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "Language",
+        "role": "table_row",
+        "value": "Arabic"
+      },
+      {
+        "label": "Country",
+        "role": "table_row",
+        "value": "Mayotte"
+      },
+      {
+        "label": "Year of Birth",
+        "role": "table_row",
+        "value": "1956"
+      },
+      {
+        "label": "Religion",
+        "role": "table_row",
+        "value": "Judaism"
+      },
+      {
+        "label": "Color",
+        "role": "table_row",
+        "value": "silver"
+      },
+      {
+        "label": "Color",
+        "role": "table_answer_field",
+        "value": ""
+      },
+      {
+        "label": "Language",
+        "role": "table_answer_field",
+        "value": ""
+      },
+      {
+        "label": "Submit",
+        "role": "submit_button",
+        "value": null
+      }
+    ],
+    "goal": "Enter the value that corresponds with each label into the form and submit when done.",
+    "model": "M5",
+    "panel": "all40",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {\n    \"color_value\": {\n      \"type\": \"text\",\n      \"value\": \"silver\"\n    },\n    \"language_value\": {\n      \"type\": \"text\",\n      \"value\": \"Arabic\"\n    }\n  },\n  \"steps\": [\n    {\n      \"id\": \"input_color\",\n      \"action\": \"input\",\n      \"role\": \"table_answer_field\",\n      \"inputs\": {\n        \"label\": \"Color\",\n        \"text\": {\n          \"slot\": \"color_value\"\n        }\n      },\n      \"outputs\": {}\n    },\n    {\n      \"id\": \"input_language\",\n      \"action\": \"input\",\n      \"role\": \"table_answer_field\",\n      \"inputs\": {\n        \"label\": \"Language\",\n        \"text\": {\n          \"slot\": \"language_value\"\n        }\n      },\n      \"outputs\": {},\n      \"after\": [\n        \"input_color\"\n      ]\n    },\n    {\n      \"id\": \"submit\",\n      \"action\": \"click\",\n      \"role\": \"submit_button\",\n      \"inputs\": {},\n      \"outputs\": {},\n      \"after\": [\n        \"input_language\"\n      ]\n    }\n  ]\n}\n```",
+    "repeat": 1,
+    "stage": 1,
+    "task": "read-table-2-test-6002"
+  },
+  {
+    "arm": "tgvp",
+    "controls": [
+      {
+        "label": "Language",
+        "role": "table_row",
+        "value": "Malay"
+      },
+      {
+        "label": "Religion",
+        "role": "table_row",
+        "value": "Judaism"
+      },
+      {
+        "label": "Last name",
+        "role": "table_row",
+        "value": "Bass"
+      },
+      {
+        "label": "First name",
+        "role": "table_row",
+        "value": "Codi"
+      },
+      {
+        "label": "Gender",
+        "role": "table_row",
+        "value": "Female"
+      },
+      {
+        "label": "First name",
+        "role": "table_answer_field",
+        "value": ""
+      },
+      {
+        "label": "Last name",
+        "role": "table_answer_field",
+        "value": ""
+      },
+      {
+        "label": "Submit",
+        "role": "submit_button",
+        "value": null
+      }
+    ],
+    "goal": "Enter the value that corresponds with each label into the form and submit when done.",
+    "model": "M5",
+    "panel": "all40",
+    "raw": "```json\n{\n  \"version\": \"tgvp-plan-v2\",\n  \"slots\": {\n    \"first_name\": {\n      \"type\": \"text\",\n      \"value\": \"Codi\"\n    },\n    \"last_name\": {\n      \"type\": \"text\",\n      \"value\": \"Bass\"\n    },\n    \"language\": {\n      \"type\": \"text\",\n      \"value\": \"Malay\"\n    },\n    \"religion\": {\n      \"type\": \"text\",\n      \"value\": \"Judaism\"\n    },\n    \"gender\": {\n      \"type\": \"text\",\n      \"value\": \"Female\"\n    }\n  },\n  \"steps\": [\n    {\n      \"id\": \"input_first_name\",\n      \"action\": \"input\",\n      \"role\": \"table_answer_field\",\n      \"inputs\": {\n        \"label\": \"First name\",\n        \"text\": {\n          \"slot\": \"first_name\"\n        }\n      },\n      \"outputs\": {}\n    },\n    {\n      \"id\": \"input_last_name\",\n      \"action\": \"input\",\n      \"role\": \"table_answer_field\",\n      \"inputs\": {\n        \"label\": \"Last name\",\n        \"text\": {\n          \"slot\": \"last_name\"\n        }\n      },\n      \"outputs\": {},\n      \"after\": [\n        \"input_first_name\"\n      ]\n    },\n    {\n      \"id\": \"input_language\",\n      \"action\": \"input\",\n      \"role\": \"table_answer_field\",\n      \"inputs\": {\n        \"label\": \"Language\",\n        \"text\": {\n          \"slot\": \"language\"\n        }\n      },\n      \"outputs\": {},\n      \"after\": [\n        \"input_last_name\"\n      ]\n    },\n    {\n      \"id\": \"input_religion\",\n      \"action\": \"input\",\n      \"role\": \"table_answer_field\",\n      \"inputs\": {\n        \"label\": \"Religion\",\n        \"text\": {\n          \"slot\": \"religion\"\n        }\n      },\n      \"outputs\": {},\n      \"after\": [\n        \"input_language\"\n      ]\n    },\n    {\n      \"id\": \"input_gender\",\n      \"action\": \"input\",\n      \"role\": \"table_answer_field\",\n      \"inputs\": {\n        \"label\": \"Gender\",\n        \"text\": {\n          \"slot\": \"gender\"\n        }\n      },\n      \"outputs\": {},\n      \"after\": [\n        \"input_religion\"\n      ]\n    },\n    {\n      \"id\": \"submit\",\n      \"action\": \"click\",\n      \"role\": \"submit_button\",\n      \"inputs\": {},\n      \"outputs\": {},\n      \"after\": [\n        \"input_gender\"\n      ]\n    }\n  ]\n}\n```",
+    "repeat": 6,
+    "stage": 1,
+    "task": "read-table-2-test-7002"
+  }
+]

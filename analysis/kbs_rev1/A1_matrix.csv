@@ -1,0 +1,5 @@
+arm,population,n,excluded,risk0_fail,risk0_success,risk1_fail,risk1_success,agreement
+direct,delivered,1189,11,0,1088,101,0,1.0
+direct,all_known,1189,11,0,1088,101,0,1.0
+full,delivered,1163,37,0,1112,51,0,1.0
+full,all_known,1193,7,30,1112,51,0,0.9748533109807209

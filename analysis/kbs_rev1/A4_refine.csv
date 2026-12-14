@@ -1,0 +1,5 @@
+model,comparison,adopted,final_success,gain,loss,both_success,both_failure,mixed,unmatched
+M1,peer_contrast,164,68,0,96,66,0,0,2
+M1,disjoint_contrast,164,68,0,61,55,0,0,48
+M2,peer_contrast,2,2,0,0,0,0,0,2
+M2,disjoint_contrast,2,2,0,0,0,0,0,2

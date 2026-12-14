@@ -1,0 +1,9 @@
+layer,code,flagged,flags,avoided,rescued,withheld,net
+1,invalid_dsl,4,4,0,0,0,0
+2,invalid_output,57,57,36,18,18,18
+2,missing_input,9,9,7,7,0,7
+3,unknown_source,2,2,1,1,0,2
+3,incompatible_binding,5,5,3,3,0,3
+4,wrong_source,6,8,5,1,4,1
+5,missing_target,6,15,5,1,4,1
+5,invalid_order,4,8,1,0,1,0

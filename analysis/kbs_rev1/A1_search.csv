@@ -1,0 +1,4 @@
+task,direct_native_failures,judged_error,L1_invalid_dsl,L2_invalid_output,also_missing_input,r1_success,precondition,withheld,revised_passed,rank,visible,stops
+search-engine-test-6001,20,19,1,19,0,0,10,10,"{""None"": 1, ""{'type': 'nonnegative_int', 'value': 0}"": 9}",4,3,"{""missing_target"": 10, ""revision_exhausted"": 8, ""timed out"": 1, ""validator_reject"": 1}"
+search-engine-test-6002,20,18,2,18,2,0,11,9,"{""None"": 1, ""{'type': 'nonnegative_int', 'value': 0}"": 10}",4,3,"{""missing_target"": 11, ""revision_exhausted"": 7, ""validator_reject"": 2}"
+search-engine-test-6003,20,20,0,20,7,18,0,2,"{""None"": 3, ""{'type': 'nonnegative_int', 'value': 0}"": 15}",3,3,"{""revision_exhausted"": 2, ""success"": 18}"

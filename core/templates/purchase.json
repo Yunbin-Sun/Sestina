@@ -1,0 +1,383 @@
+{
+  "version": "tgvp-plan-v2",
+  "slots": {
+    "product": {
+      "role": "product",
+      "type": "text"
+    },
+    "account": {
+      "role": "account",
+      "type": "text"
+    },
+    "recipient": {
+      "role": "recipient",
+      "type": "text"
+    },
+    "address": {
+      "role": "address",
+      "type": "text"
+    }
+  },
+  "steps": [
+    {
+      "id": "bank",
+      "action": "click",
+      "role": "app",
+      "inputs": {
+        "label": "OpenBanking"
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "card",
+      "action": "click",
+      "role": "account",
+      "inputs": {
+        "page": {
+          "ref": [
+            "bank",
+            "page"
+          ]
+        },
+        "label": {
+          "slot": "account"
+        }
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "reveal",
+      "action": "click",
+      "role": "reveal_card",
+      "inputs": {
+        "page": {
+          "ref": [
+            "card",
+            "page"
+          ]
+        },
+        "label": "Show card details"
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "card_value_1",
+      "action": "read",
+      "role": "table_row",
+      "inputs": {
+        "page": {
+          "ref": [
+            "reveal",
+            "page"
+          ]
+        },
+        "label": "Card Number"
+      },
+      "outputs": {
+        "value": {
+          "type": "text"
+        }
+      },
+      "after": [
+        "reveal"
+      ]
+    },
+    {
+      "id": "card_value_2",
+      "action": "read",
+      "role": "table_row",
+      "inputs": {
+        "page": {
+          "ref": [
+            "reveal",
+            "page"
+          ]
+        },
+        "label": "Expiry (MM/YY)"
+      },
+      "outputs": {
+        "value": {
+          "type": "text"
+        }
+      },
+      "after": [
+        "card_value_1"
+      ]
+    },
+    {
+      "id": "card_value_3",
+      "action": "read",
+      "role": "table_row",
+      "inputs": {
+        "page": {
+          "ref": [
+            "reveal",
+            "page"
+          ]
+        },
+        "label": "CVV"
+      },
+      "outputs": {
+        "value": {
+          "type": "text"
+        }
+      },
+      "after": [
+        "card_value_2"
+      ]
+    },
+    {
+      "id": "card_value_4",
+      "action": "read",
+      "role": "table_row",
+      "inputs": {
+        "page": {
+          "ref": [
+            "reveal",
+            "page"
+          ]
+        },
+        "label": "Name on Card"
+      },
+      "outputs": {
+        "value": {
+          "type": "text"
+        }
+      },
+      "after": [
+        "card_value_3"
+      ]
+    },
+    {
+      "id": "shop",
+      "action": "click",
+      "role": "app",
+      "inputs": {
+        "label": "OpenShop"
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      },
+      "after": [
+        "card_value_4"
+      ]
+    },
+    {
+      "id": "cart",
+      "action": "click",
+      "role": "shop_view",
+      "inputs": {
+        "page": {
+          "ref": [
+            "shop",
+            "page"
+          ]
+        },
+        "label": "Cart"
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "checkout",
+      "action": "click",
+      "role": "checkout",
+      "inputs": {
+        "page": {
+          "ref": [
+            "cart",
+            "page"
+          ]
+        },
+        "label": {
+          "slot": "product"
+        }
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "input_1",
+      "action": "input",
+      "role": "field",
+      "inputs": {
+        "page": {
+          "ref": [
+            "checkout",
+            "page"
+          ]
+        },
+        "label": "Full Name",
+        "text": {
+          "slot": "recipient"
+        }
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "input_2",
+      "action": "input",
+      "role": "field",
+      "inputs": {
+        "page": {
+          "ref": [
+            "input_1",
+            "page"
+          ]
+        },
+        "label": "Shipping Address",
+        "text": {
+          "slot": "address"
+        }
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "input_3",
+      "action": "input",
+      "role": "field",
+      "inputs": {
+        "page": {
+          "ref": [
+            "input_2",
+            "page"
+          ]
+        },
+        "label": "Card Number",
+        "text": {
+          "ref": [
+            "card_value_1",
+            "value"
+          ]
+        }
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "input_4",
+      "action": "input",
+      "role": "field",
+      "inputs": {
+        "page": {
+          "ref": [
+            "input_3",
+            "page"
+          ]
+        },
+        "label": "Expiry (MM/YY)",
+        "text": {
+          "ref": [
+            "card_value_2",
+            "value"
+          ]
+        }
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "input_5",
+      "action": "input",
+      "role": "field",
+      "inputs": {
+        "page": {
+          "ref": [
+            "input_4",
+            "page"
+          ]
+        },
+        "label": "CVV",
+        "text": {
+          "ref": [
+            "card_value_3",
+            "value"
+          ]
+        }
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "input_6",
+      "action": "input",
+      "role": "field",
+      "inputs": {
+        "page": {
+          "ref": [
+            "input_5",
+            "page"
+          ]
+        },
+        "label": "Name on Card",
+        "text": {
+          "ref": [
+            "card_value_4",
+            "value"
+          ]
+        }
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "submit",
+      "action": "click",
+      "role": "submit",
+      "inputs": {
+        "page": {
+          "ref": [
+            "input_6",
+            "page"
+          ]
+        },
+        "label": "Place Order"
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    }
+  ]
+}

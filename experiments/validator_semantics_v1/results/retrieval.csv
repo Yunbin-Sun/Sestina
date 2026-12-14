@@ -1,0 +1,7 @@
+rule,metric,checkbox_n,checkbox_credit,total_n,total_credit
+Slot-only,match,25,0,25,0
+Slot-only,reject,25,25,125,25
+original,match,25,25,25,25
+original,reject,25,25,125,25
+optimized,match,25,25,25,25
+optimized,reject,25,25,125,125

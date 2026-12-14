@@ -1,0 +1,5 @@
+task,n,unique_text,old_text,unique_features,old_features,no_pool
+click-checkboxes-large,25,25,0,25,0,0
+click-checkboxes-soft,25,25,0,1,25,25
+read-table-2,50,1,50,1,50,0
+search-engine,50,50,0,50,0,0

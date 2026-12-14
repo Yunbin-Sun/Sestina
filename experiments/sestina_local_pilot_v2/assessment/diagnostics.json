@@ -1,0 +1,2183 @@
+[
+ {
+  "tag": "Checkout-01-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5113)"
+     },
+     "target_label": "Card Number"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/13/inputs/text",
+    "step_id": "step_14",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Expiry (MM/YY)",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5113)"
+     },
+     "target_label": "Expiry (MM/YY)"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/14/inputs/text",
+    "step_id": "step_15",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "CVV",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5113)"
+     },
+     "target_label": "CVV"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/15/inputs/text",
+    "step_id": "step_16",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Name on Card",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5113)"
+     },
+     "target_label": "Name on Card"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-01-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5113)"
+     },
+     "target_label": "Card Number"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/13/inputs/text",
+    "step_id": "step_14",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Expiry (MM/YY)",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5113)"
+     },
+     "target_label": "Expiry (MM/YY)"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/14/inputs/text",
+    "step_id": "step_15",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "CVV",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5113)"
+     },
+     "target_label": "CVV"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/15/inputs/text",
+    "step_id": "step_16",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Name on Card",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5113)"
+     },
+     "target_label": "Name on Card"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-01-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-01-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-02-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text/ref/0",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": "step_6",
+     "source_label": "Card Number",
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "Card Number"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/13/inputs/text/ref/0",
+    "step_id": "step_14",
+    "evidence": {
+     "source_step": "step_7",
+     "source_label": "Expiry (MM/YY)",
+     "expected_label": "Expiry (MM/YY)",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "Expiry (MM/YY)"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/14/inputs/text/ref/0",
+    "step_id": "step_15",
+    "evidence": {
+     "source_step": "step_8",
+     "source_label": "CVV",
+     "expected_label": "CVV",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "CVV"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/15/inputs/text/ref/0",
+    "step_id": "step_16",
+    "evidence": {
+     "source_step": "step_9",
+     "source_label": "Name on Card",
+     "expected_label": "Name on Card",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "Name on Card"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-02-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text/ref/0",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": "step_6",
+     "source_label": "Card Number",
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "Card Number"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/13/inputs/text/ref/0",
+    "step_id": "step_14",
+    "evidence": {
+     "source_step": "step_7",
+     "source_label": "Expiry (MM/YY)",
+     "expected_label": "Expiry (MM/YY)",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "Expiry (MM/YY)"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/14/inputs/text/ref/0",
+    "step_id": "step_15",
+    "evidence": {
+     "source_step": "step_8",
+     "source_label": "CVV",
+     "expected_label": "CVV",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "CVV"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/15/inputs/text/ref/0",
+    "step_id": "step_16",
+    "evidence": {
+     "source_step": "step_9",
+     "source_label": "Name on Card",
+     "expected_label": "Name on Card",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "Name on Card"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-02-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/15/inputs/text",
+    "step_id": "step_16",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "Card Number"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-02-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/15/inputs/text",
+    "step_id": "step_16",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5123)"
+     },
+     "target_label": "Card Number"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-03-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-03-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-03-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5138)"
+     },
+     "target_label": "Card Number"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-03-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5138)"
+     },
+     "target_label": "Card Number"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-04-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-04-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-04-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-04-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-05-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-05-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-05-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-05-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-06-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-06-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-06-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text/ref/0",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": "step_6",
+     "source_label": "Card Number",
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5168)"
+     },
+     "target_label": "Card Number"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/13/inputs/text/ref/0",
+    "step_id": "step_14",
+    "evidence": {
+     "source_step": "step_7",
+     "source_label": "Expiry (MM/YY)",
+     "expected_label": "Expiry (MM/YY)",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5168)"
+     },
+     "target_label": "Expiry (MM/YY)"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/14/inputs/text/ref/0",
+    "step_id": "step_15",
+    "evidence": {
+     "source_step": "step_8",
+     "source_label": "CVV",
+     "expected_label": "CVV",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5168)"
+     },
+     "target_label": "CVV"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/15/inputs/text/ref/0",
+    "step_id": "step_16",
+    "evidence": {
+     "source_step": "step_9",
+     "source_label": "Name on Card",
+     "expected_label": "Name on Card",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5168)"
+     },
+     "target_label": "Name on Card"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-06-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text/ref/0",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": "step_6",
+     "source_label": "Card Number",
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5168)"
+     },
+     "target_label": "Card Number"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/13/inputs/text/ref/0",
+    "step_id": "step_14",
+    "evidence": {
+     "source_step": "step_7",
+     "source_label": "Expiry (MM/YY)",
+     "expected_label": "Expiry (MM/YY)",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5168)"
+     },
+     "target_label": "Expiry (MM/YY)"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/14/inputs/text/ref/0",
+    "step_id": "step_15",
+    "evidence": {
+     "source_step": "step_8",
+     "source_label": "CVV",
+     "expected_label": "CVV",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5168)"
+     },
+     "target_label": "CVV"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/15/inputs/text/ref/0",
+    "step_id": "step_16",
+    "evidence": {
+     "source_step": "step_9",
+     "source_label": "Name on Card",
+     "expected_label": "Name on Card",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5168)"
+     },
+     "target_label": "Name on Card"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-07-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-07-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-07-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-07-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-08-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-08-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-08-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-08-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-09-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-09-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-09-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-09-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-10-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/11/inputs/text/ref/0",
+    "step_id": "step_12",
+    "evidence": {
+     "source_step": "step_6",
+     "source_label": "Card Number",
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5203)"
+     },
+     "target_label": "Card Number"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text/ref/0",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": "step_7",
+     "source_label": "Expiry (MM/YY)",
+     "expected_label": "Expiry (MM/YY)",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5203)"
+     },
+     "target_label": "Expiry (MM/YY)"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/13/inputs/text/ref/0",
+    "step_id": "step_14",
+    "evidence": {
+     "source_step": "step_8",
+     "source_label": "CVV",
+     "expected_label": "CVV",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5203)"
+     },
+     "target_label": "CVV"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/14/inputs/text/ref/0",
+    "step_id": "step_15",
+    "evidence": {
+     "source_step": "step_9",
+     "source_label": "Name on Card",
+     "expected_label": "Name on Card",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5203)"
+     },
+     "target_label": "Name on Card"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-10-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/11/inputs/text/ref/0",
+    "step_id": "step_12",
+    "evidence": {
+     "source_step": "step_6",
+     "source_label": "Card Number",
+     "expected_label": "Card Number",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5203)"
+     },
+     "target_label": "Card Number"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/12/inputs/text/ref/0",
+    "step_id": "step_13",
+    "evidence": {
+     "source_step": "step_7",
+     "source_label": "Expiry (MM/YY)",
+     "expected_label": "Expiry (MM/YY)",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5203)"
+     },
+     "target_label": "Expiry (MM/YY)"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/13/inputs/text/ref/0",
+    "step_id": "step_14",
+    "evidence": {
+     "source_step": "step_8",
+     "source_label": "CVV",
+     "expected_label": "CVV",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5203)"
+     },
+     "target_label": "CVV"
+    }
+   },
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/14/inputs/text/ref/0",
+    "step_id": "step_15",
+    "evidence": {
+     "source_step": "step_9",
+     "source_label": "Name on Card",
+     "expected_label": "Name on Card",
+     "expected_output": "value",
+     "expected_record": {
+      "reveal_card": "Show card details",
+      "account": "INK BUSINESS CARD (...5203)"
+     },
+     "target_label": "Name on Card"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-10-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Checkout-10-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Order-01-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72106",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-01-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72106",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-01-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72106",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-01-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72106",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-02-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72206",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-02-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72206",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-02-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72206",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-02-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72206",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-03-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/4/inputs/text",
+    "step_id": "step_5",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72309",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-03-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/4/inputs/text",
+    "step_id": "step_5",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72309",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-03-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72309",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-03-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72309",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-04-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72406",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-04-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72406",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-04-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72406",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-04-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72406",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-05-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72506",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-05-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72506",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-05-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72506",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-05-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72506",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-06-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72609",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-06-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72609",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-06-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72609",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-06-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72609",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-07-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72706",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-07-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72706",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-07-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72706",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-07-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72706",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-08-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72806",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-08-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72806",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-08-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72806",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-08-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72806",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-09-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "task_mismatch",
+    "severity": "error",
+    "path": "/steps",
+    "step_id": null,
+    "evidence": {
+     "missing_fields": [
+      "Reply to user"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-09-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "task_mismatch",
+    "severity": "error",
+    "path": "/steps",
+    "step_id": null,
+    "evidence": {
+     "missing_fields": [
+      "Reply to user"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-09-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72909",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-09-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72909",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-10-0",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T73006",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-10-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T73006",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-10-1",
+  "mode": "full",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T73006",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Order-10-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T73006",
+     "expected_output": "value",
+     "expected_record": {
+      "shop_view": "Orders"
+     },
+     "target_label": "Reply to user"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Message-01-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-01-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-01-1",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-01-1",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-02-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-02-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-02-1",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-02-1",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-03-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-03-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-03-1",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-03-1",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-04-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-04-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-04-1",
+  "mode": "full",
+  "stage": "no_intent",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "unrecognized_instruction",
+    "severity": "error",
+    "path": "/steps",
+    "step_id": null,
+    "evidence": {
+     "detail": "No public source declaration for this instruction"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Message-04-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Message-05-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-05-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-05-1",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-05-1",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-06-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-06-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-06-1",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-06-1",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-07-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-07-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-07-1",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-07-1",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-08-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-08-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-08-1",
+  "mode": "full",
+  "stage": "no_intent",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "unrecognized_instruction",
+    "severity": "error",
+    "path": "/steps",
+    "step_id": null,
+    "evidence": {
+     "detail": "No public source declaration for this instruction"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Message-08-1",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "accept",
+  "issues": []
+ },
+ {
+  "tag": "Message-09-0",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-09-0",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-09-1",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-09-1",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-10-0",
+  "mode": "full",
+  "stage": "no_intent",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "unrecognized_instruction",
+    "severity": "error",
+    "path": "/steps",
+    "step_id": null,
+    "evidence": {
+     "detail": "No public source declaration for this instruction"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Message-10-0",
+  "mode": "task_sentence",
+  "stage": "checked",
+  "decision": "revise",
+  "issues": [
+   {
+    "code": "wrong_source",
+    "severity": "error",
+    "path": "/steps/3/inputs/text",
+    "step_id": "step_4",
+    "evidence": {
+     "source_step": null,
+     "source_label": null,
+     "expected_label": "Nov 20, 9:48 AM",
+     "expected_output": "value",
+     "expected_record": {
+      "conversation": "Owen Bay"
+     },
+     "target_label": "New Todo"
+    }
+   }
+  ]
+ },
+ {
+  "tag": "Message-10-1",
+  "mode": "full",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ },
+ {
+  "tag": "Message-10-1",
+  "mode": "task_sentence",
+  "stage": "adaptation_failed",
+  "decision": "KeyError",
+  "issues": []
+ }
+]

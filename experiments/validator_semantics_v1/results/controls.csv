@@ -1,0 +1,17 @@
+name,truth,expected,stage,common,codes0,codes1,codes2,v0,v1,v2
+direct,aligned,[],target,[],{},{},{},accept,accept,accept
+empty,aligned,[],target,[],{},{},{},accept,accept,accept
+nested_empty,aligned,[],target,[],{},{},{},accept,accept,accept
+suffix,aligned,"[""value_transformation""]",target,[],"{""wrong_source"":[4]}",{},"{""value_transformation"":[4]}",revise,accept,revise
+space,aligned,"[""value_transformation""]",target,[],"{""wrong_source"":[4]}",{},"{""value_transformation"":[4]}",revise,accept,revise
+wrong_record,wrong,"[""wrong_source""]",target,[],"{""wrong_source"":[4]}","{""wrong_source"":[4]}","{""wrong_source"":[4]}",revise,revise,revise
+wrong_row,wrong,"[""wrong_source""]",target,[],"{""wrong_source"":[4]}","{""wrong_source"":[4]}","{""wrong_source"":[4]}",revise,revise,revise
+both_faults,wrong,"[""wrong_source"",""value_transformation""]",target,[],"{""wrong_source"":[4]}","{""wrong_source"":[4]}","{""value_transformation"":[4],""wrong_source"":[4]}",revise,revise,revise
+literal,unknown,"[""untraceable_source""]",target,[],"{""wrong_source"":[4]}",{},"{""untraceable_source"":[4]}",revise,accept,revise
+no_record,unknown,"[""untraceable_source""]",target,[],"{""wrong_source"":[4]}",{},"{""untraceable_source"":[4]}",revise,accept,revise
+missing_sink,unknown,[],no_target,"[[""task_mismatch"",""/steps""]]",{},{},{},revise,revise,revise
+dangling,unknown,[],early_block,"[[""unknown_source"",""/steps/4/inputs/text/ref/0""]]",{},{},{},revise,revise,revise
+same_value_wrong_row,wrong,"[""wrong_source""]",target,[],"{""wrong_source"":[1]}","{""wrong_source"":[1]}","{""wrong_source"":[1]}",revise,revise,revise
+equal_literal,unknown,"[""untraceable_source""]",target,[],{},{},"{""untraceable_source"":[1]}",accept,accept,accept
+bad_literal,unknown,"[""untraceable_source""]",target,"[[""task_mismatch"",""/steps/1/inputs/text""]]",{},{},"{""untraceable_source"":[1]}",revise,revise,revise
+bad_order,aligned,[],target,"[[""invalid_order"",""/steps/2/after""]]",{},{},{},revise,revise,revise

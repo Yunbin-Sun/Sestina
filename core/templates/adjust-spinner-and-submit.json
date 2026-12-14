@@ -1,0 +1,180 @@
+{
+  "slots": {
+    "target_value": {
+      "role": "target_value",
+      "type": "int"
+    }
+  },
+  "steps": [
+    {
+      "action": "read",
+      "id": "read",
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      },
+      "role": "spinner"
+    },
+    {
+      "action": "click",
+      "cases": [
+        {
+          "from": "read",
+          "when": {
+            "args": [
+              {
+                "ref": [
+                  "$from",
+                  "page",
+                  "spinner_value"
+                ]
+              },
+              {
+                "slot": "target_value"
+              }
+            ],
+            "op": "lt"
+          }
+        },
+        {
+          "from": "up",
+          "repeat": true,
+          "when": {
+            "args": [
+              {
+                "ref": [
+                  "$from",
+                  "page",
+                  "spinner_value"
+                ]
+              },
+              {
+                "slot": "target_value"
+              }
+            ],
+            "op": "lt"
+          }
+        }
+      ],
+      "id": "up",
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      },
+      "role": "spinner_up"
+    },
+    {
+      "action": "click",
+      "cases": [
+        {
+          "from": "read",
+          "when": {
+            "args": [
+              {
+                "ref": [
+                  "$from",
+                  "page",
+                  "spinner_value"
+                ]
+              },
+              {
+                "slot": "target_value"
+              }
+            ],
+            "op": "gt"
+          }
+        },
+        {
+          "from": "down",
+          "repeat": true,
+          "when": {
+            "args": [
+              {
+                "ref": [
+                  "$from",
+                  "page",
+                  "spinner_value"
+                ]
+              },
+              {
+                "slot": "target_value"
+              }
+            ],
+            "op": "gt"
+          }
+        }
+      ],
+      "id": "down",
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      },
+      "role": "spinner_down"
+    },
+    {
+      "action": "click",
+      "cases": [
+        {
+          "from": "read",
+          "when": {
+            "args": [
+              {
+                "ref": [
+                  "$from",
+                  "page",
+                  "spinner_value"
+                ]
+              },
+              {
+                "slot": "target_value"
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        {
+          "from": "up",
+          "when": {
+            "args": [
+              {
+                "ref": [
+                  "$from",
+                  "page",
+                  "spinner_value"
+                ]
+              },
+              {
+                "slot": "target_value"
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        {
+          "from": "down",
+          "when": {
+            "args": [
+              {
+                "ref": [
+                  "$from",
+                  "page",
+                  "spinner_value"
+                ]
+              },
+              {
+                "slot": "target_value"
+              }
+            ],
+            "op": "eq"
+          }
+        }
+      ],
+      "id": "submit",
+      "role": "submit_button"
+    }
+  ],
+  "version": "tgvp-plan-v2"
+}

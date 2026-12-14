@@ -1,0 +1,6 @@
+template,fixed_nodes,fixed_slots,nodes_per_target,slots_per_target,lines,source_bindings
+checkbox-select-and-submit,1,0,1,1,43,0
+paragraph-word-and-submit,3,1,0,0,47,0
+adjust-spinner-and-submit,4,1,0,0,180,0
+purchase,17,4,0,0,383,4
+order_answer,5,1,0,0,108,1

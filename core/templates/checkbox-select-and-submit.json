@@ -1,0 +1,43 @@
+{
+  "for_each": {
+    "in": {
+      "parameter": "targets"
+    },
+    "index_base": 1,
+    "item": "target",
+    "slot": {
+      "name": "target_{index}",
+      "role": "checkbox_label",
+      "type": "text",
+      "value": {
+        "item": "target"
+      }
+    },
+    "step": {
+      "action": "check",
+      "id": "check_{index}",
+      "inputs": {
+        "label": {
+          "slot": "target_{index}"
+        }
+      },
+      "role": "target_checkbox"
+    }
+  },
+  "parameters": {
+    "targets": {
+      "type": "text_list"
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "after": {
+        "step_ids": "for_each"
+      },
+      "id": "submit",
+      "role": "submit_button"
+    }
+  ],
+  "version": "tgvp-plan-v2"
+}

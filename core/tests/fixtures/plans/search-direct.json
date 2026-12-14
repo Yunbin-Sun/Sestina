@@ -1,0 +1,39 @@
+{
+  "version": "tgvp-plan-v1",
+  "assumptions": ["Full pages have equal capacity", "Results are consecutive", "The required page number is visible and clickable"],
+  "slots": {
+    "query": {"role": "search_query", "type": "text", "value": "Ada"},
+    "rank": {"role": "result_rank", "type": "positive_int", "value": 8}
+  },
+  "steps": [
+    {"id": "a", "action": "input", "role": "search_box", "inputs": {"text": {"slot": "query"}}},
+    {"id": "b", "action": "click", "role": "search_button", "after": ["a"], "outputs": {"page": {"type": "page_view"}}},
+    {
+      "id": "c", "action": "click", "role": "result_link",
+      "cases": [{"from": "b", "when": {"op": "le", "args": [{"slot": "rank"}, {"op": "count", "args": [{"ref": ["$from", "page", "results"]}]}]}}],
+      "inputs": {"page": {"ref": ["$from", "page"]}, "index": {"slot": "rank"}}
+    },
+    {
+      "id": "d", "action": "click", "role": "page_number",
+      "cases": [{"from": "b", "when": {"op": "and", "args": [
+        {"op": "lt", "args": [0, {"op": "count", "args": [{"ref": ["$from", "page", "results"]}]}]},
+        {"op": "lt", "args": [{"op": "count", "args": [{"ref": ["$from", "page", "results"]}]}, {"slot": "rank"}]}
+      ]}}],
+      "inputs": {
+        "page": {"ref": ["$from", "page"]},
+        "number": {"op": "ceil_div", "args": [{"slot": "rank"}, {"op": "count", "args": [{"ref": ["$from", "page", "results"]}]}]}
+      },
+      "outputs": {"page": {"type": "page_view"}}
+    },
+    {
+      "id": "e", "action": "click", "role": "result_link",
+      "inputs": {
+        "page": {"ref": ["d", "page"]},
+        "index": {"op": "add", "args": [1, {"op": "mod", "args": [
+          {"op": "sub", "args": [{"slot": "rank"}, 1]},
+          {"op": "count", "args": [{"ref": ["b", "page", "results"]}]}
+        ]}]}
+      }
+    }
+  ]
+}

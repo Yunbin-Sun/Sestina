@@ -1,0 +1,33 @@
+panel,model,stage,code,detail,field,n
+all40,M1,1,invalid_dsl,Expected an object,output,2
+all40,M1,1,invalid_json,"Expecting ',' delimiter",,4
+all40,M2,1,invalid_dsl,Expected an object,output,101
+all40,M2,2,invalid_dsl,Expected an object,output,6
+all40,M2,1,invalid_json,"Expecting ',' delimiter",,3
+all40,M2,1,invalid_dsl,Expected an array,after,3
+all40,M2,2,invalid_json,Extra data,,1
+all40,M2,1,invalid_dsl,Unknown member,output,2
+all40,M2,1,invalid_dsl,Unknown member,type,1
+all40,M2,2,invalid_dsl,Required member is missing,output,1
+all40,M2,1,invalid_json,Expecting property name enclosed in double quotes,,1
+all40,M2,1,invalid_dsl,Required member is missing,output,1
+all40,M2,2,invalid_json,"Expecting ',' delimiter",,1
+all40,M3,1,invalid_dsl,Expected an object,output,64
+all40,M3,2,invalid_dsl,add requires 2 operands,args,1
+all40,M3,1,invalid_dsl,add requires 2 operands,args,3
+all40,M3,2,invalid_dsl,Expected an object,output,1
+all40,M3,1,invalid_dsl,Unknown member,$from,1
+all40,P3a,1,invalid_dsl,Expected an object,output,154
+all40,P3a,1,invalid_json,"Expecting ',' delimiter",,4
+all40,P3bc,1,invalid_json,"Expecting ',' delimiter",,9
+all40,P3bc,1,invalid_json,Expecting property name enclosed in double quotes,,1
+all36,M5,1,malformed_response,wire JSON,,60
+all40,M5,1,invalid_dsl,Required member is missing,role,487
+all40,M5,1,invalid_json,Expecting value,,3
+all40,M5,1,invalid_dsl,Expected a non-empty string,0,2
+all40,M5,1,invalid_dsl,Expected an object,output,1
+all36,M4,2,invalid_dsl,Required member is missing,role,1
+all40,M4,1,invalid_dsl,Expected an object,output,35
+all40,M4,1,invalid_dsl,Expected an array,after,1
+all40,M4,2,invalid_dsl,Expected an object,output,5
+all40,M4,1,invalid_dsl,Required member is missing,role,1

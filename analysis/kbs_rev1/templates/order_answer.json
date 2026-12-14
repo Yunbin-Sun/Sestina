@@ -1,0 +1,108 @@
+{
+  "version": "tgvp-plan-v2",
+  "slots": {
+    "item": {
+      "role": "order_item",
+      "type": "text"
+    }
+  },
+  "steps": [
+    {
+      "id": "shop",
+      "action": "click",
+      "role": "app",
+      "inputs": {
+        "label": "OpenShop"
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "orders",
+      "action": "click",
+      "role": "shop_view",
+      "inputs": {
+        "page": {
+          "ref": [
+            "shop",
+            "page"
+          ]
+        },
+        "label": "Orders"
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "total",
+      "action": "read",
+      "role": "table_row",
+      "inputs": {
+        "page": {
+          "ref": [
+            "orders",
+            "page"
+          ]
+        },
+        "label": {
+          "slot": "item"
+        }
+      },
+      "outputs": {
+        "value": {
+          "type": "text"
+        }
+      }
+    },
+    {
+      "id": "draft",
+      "action": "input",
+      "role": "field",
+      "inputs": {
+        "page": {
+          "ref": [
+            "orders",
+            "page"
+          ]
+        },
+        "label": "Reply to user",
+        "text": {
+          "ref": [
+            "total",
+            "value"
+          ]
+        }
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    },
+    {
+      "id": "submit",
+      "action": "click",
+      "role": "submit",
+      "inputs": {
+        "page": {
+          "ref": [
+            "draft",
+            "page"
+          ]
+        },
+        "label": "Send reply"
+      },
+      "outputs": {
+        "page": {
+          "type": "page_view"
+        }
+      }
+    }
+  ]
+}

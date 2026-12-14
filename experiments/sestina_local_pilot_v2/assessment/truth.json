@@ -1,0 +1,1342 @@
+[
+ {
+  "tag": "Checkout-01-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5113)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "transformed"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5113)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "transformed"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5113)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "transformed"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5113)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-01-1",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5113)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5113)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5113)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5113)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-02-0",
+  "truth": "unknown",
+  "reason": "unverified_read",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 5,
+    "record": null,
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "unverified_read"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 6,
+    "record": null,
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "unverified_read"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 7,
+    "record": null,
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "unverified_read"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 8,
+    "record": null,
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "unverified_read"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-02-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 15,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5123)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "transformed"
+   },
+   {
+    "sink": 16,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5123)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 17,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5123)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 18,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5123)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-03-0",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5138)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5138)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5138)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5138)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-03-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5138)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "transformed"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5138)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5138)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5138)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-04-0",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 14,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5143)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5143)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 16,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5143)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 17,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5143)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-04-1",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5143)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5143)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5143)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5143)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-05-0",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5153)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5153)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5153)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5153)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-05-1",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5153)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5153)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5153)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5153)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-06-0",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5168)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5168)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5168)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5168)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-06-1",
+  "truth": "unknown",
+  "reason": "unverified_read",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 5,
+    "record": null,
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "unverified_read"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 6,
+    "record": null,
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "unverified_read"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 7,
+    "record": null,
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "unverified_read"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 8,
+    "record": null,
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "unverified_read"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-07-0",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5173)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5173)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5173)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5173)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-07-1",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5173)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5173)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5173)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5173)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-08-0",
+  "truth": "unknown",
+  "reason": "unresolved",
+  "bindings": [
+   {
+    "sink": 14,
+    "destination": "Card Number",
+    "read": null,
+    "record": null,
+    "observed": null,
+    "expected": "Card Number",
+    "status": "unresolved"
+   },
+   {
+    "sink": 15,
+    "destination": "Expiry (MM/YY)",
+    "read": null,
+    "record": null,
+    "observed": null,
+    "expected": "Expiry (MM/YY)",
+    "status": "unresolved"
+   },
+   {
+    "sink": 16,
+    "destination": "CVV",
+    "read": null,
+    "record": null,
+    "observed": null,
+    "expected": "CVV",
+    "status": "unresolved"
+   },
+   {
+    "sink": 17,
+    "destination": "Name on Card",
+    "read": null,
+    "record": null,
+    "observed": null,
+    "expected": "Name on Card",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-08-1",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5183)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5183)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5183)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5183)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-09-0",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5198)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5198)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5198)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5198)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-09-1",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 12,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5198)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 13,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5198)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 14,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5198)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 15,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5198)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-10-0",
+  "truth": "unknown",
+  "reason": "unverified_read",
+  "bindings": [
+   {
+    "sink": 11,
+    "destination": "Card Number",
+    "read": 5,
+    "record": null,
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "unverified_read"
+   },
+   {
+    "sink": 12,
+    "destination": "Expiry (MM/YY)",
+    "read": 6,
+    "record": null,
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "unverified_read"
+   },
+   {
+    "sink": 13,
+    "destination": "CVV",
+    "read": 7,
+    "record": null,
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "unverified_read"
+   },
+   {
+    "sink": 14,
+    "destination": "Name on Card",
+    "read": 8,
+    "record": null,
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "unverified_read"
+   }
+  ]
+ },
+ {
+  "tag": "Checkout-10-1",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 15,
+    "destination": "Card Number",
+    "read": 6,
+    "record": "INK BUSINESS CARD (...5203)",
+    "observed": "Card Number",
+    "expected": "Card Number",
+    "status": "aligned"
+   },
+   {
+    "sink": 16,
+    "destination": "Expiry (MM/YY)",
+    "read": 7,
+    "record": "INK BUSINESS CARD (...5203)",
+    "observed": "Expiry (MM/YY)",
+    "expected": "Expiry (MM/YY)",
+    "status": "aligned"
+   },
+   {
+    "sink": 17,
+    "destination": "CVV",
+    "read": 8,
+    "record": "INK BUSINESS CARD (...5203)",
+    "observed": "CVV",
+    "expected": "CVV",
+    "status": "aligned"
+   },
+   {
+    "sink": 18,
+    "destination": "Name on Card",
+    "read": 9,
+    "record": "INK BUSINESS CARD (...5203)",
+    "observed": "Name on Card",
+    "expected": "Name on Card",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Order-01-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72106",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72106",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-01-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72106",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72106",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-02-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72206",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72206",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-02-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72206",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72206",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-03-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 4,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72309",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72309",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-03-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72309",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72309",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-04-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72406",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72406",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-04-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72406",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72406",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-05-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72506",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72506",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-05-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72506",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72506",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-06-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72609",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72609",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-06-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72609",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72609",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-07-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72706",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72706",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-07-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72706",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72706",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-08-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72806",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72806",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-08-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72806",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72806",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-09-0",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Order-09-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72909",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T72909",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-10-0",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T73006",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T73006",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Order-10-1",
+  "truth": "unknown",
+  "reason": "transformed",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "Reply to user",
+    "read": 2,
+    "record": "Orders",
+    "observed": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T73006",
+    "expected": "Paid total | AOBIO Shipping Label Printer, 4x6 Desktop Direct Thermal Label Printer for Shipping Packages Postage Home Small Business, Model T73006",
+    "status": "transformed"
+   }
+  ]
+ },
+ {
+  "tag": "Message-01-0",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-01-1",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-02-0",
+  "truth": "unknown",
+  "reason": "unresolved",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "New Todo",
+    "read": null,
+    "record": null,
+    "observed": null,
+    "expected": "Nov 12, 9:32 AM",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "tag": "Message-02-1",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-03-0",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-03-1",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-04-0",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-04-1",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 4,
+    "destination": "New Todo",
+    "read": 2,
+    "record": "June Park",
+    "observed": "Nov 14, 9:36 AM",
+    "expected": "Nov 14, 9:36 AM",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Message-05-0",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-05-1",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-06-0",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-06-1",
+  "truth": "unknown",
+  "reason": "unresolved",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "New Todo",
+    "read": null,
+    "record": null,
+    "observed": null,
+    "expected": "Nov 16, 9:40 AM",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "tag": "Message-07-0",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-07-1",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-08-0",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-08-1",
+  "truth": "aligned",
+  "reason": "traceable",
+  "bindings": [
+   {
+    "sink": 4,
+    "destination": "New Todo",
+    "read": 2,
+    "record": "Nico Gray",
+    "observed": "Nov 18, 9:44 AM",
+    "expected": "Nov 18, 9:44 AM",
+    "status": "aligned"
+   }
+  ]
+ },
+ {
+  "tag": "Message-09-0",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-09-1",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ },
+ {
+  "tag": "Message-10-0",
+  "truth": "unknown",
+  "reason": "unverified_read",
+  "bindings": [
+   {
+    "sink": 3,
+    "destination": "New Todo",
+    "read": 1,
+    "record": null,
+    "observed": "Owen Bay Nov 20, 9:48 AM",
+    "expected": "Nov 20, 9:48 AM",
+    "status": "unverified_read"
+   }
+  ]
+ },
+ {
+  "tag": "Message-10-1",
+  "truth": "unknown",
+  "reason": "missing_or_repeated_sink",
+  "bindings": []
+ }
+]

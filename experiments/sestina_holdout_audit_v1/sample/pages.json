@@ -1,0 +1,8366 @@
+[
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412000,
+  "sha256": "3dcc41a0698ba4d6c0c08e8436942cf44e8be6888865e4f5d84a7ca8f5913197",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select osOb6, D3D, v1qtNz9, HZRmaG, c3Jb6w3, ceLzmpE and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "M7R",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "HZRmaG",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "v1qtNz9",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "zL6wgwc",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "osOb6",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "4jVeXC",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "WN",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "c3Jb6w3",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "ceLzmpE",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "ow",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "D50IK",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "D3D",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412001,
+  "sha256": "9c6a931e71b5dac4db34bdaabff7c2817c67ddb93482c12eead2b759a59a40b7",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select UUc57R, hEFDp, psYHOR, 7H, IN, oR, Ry, nZa, VbrEgZD, BWJp3QY and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "7H",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "dAPoj",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "Ry",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "hEFDp",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "nZa",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "VbrEgZD",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "eph3uB",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "BWJp3QY",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "oR",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "psYHOR",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "IN",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "UUc57R",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412002,
+  "sha256": "94d6e261bf1957dabdfb16f1cdbe3652a492c7960afc8c9a704e71b1d65099c9",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select QCOF2, VSF0pu, acLoeK, KvrBj, NLKmv, 2U, 1SJ, yroV, 2JzQ2, 5IRu and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "qua",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "1SJ",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "KvrBj",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "L2",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "yroV",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "acLoeK",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "VSF0pu",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "2JzQ2",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "5IRu",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "2U",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "QCOF2",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "NLKmv",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412003,
+  "sha256": "e2b7a2b3b28b4924fd40eea73efdad279a405e92e2f484d791c34145ab904b53",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select J3S3, gnSwYtL, C43GG, WgP9a, i4dtG, fbeDKT, DIkP, DJzxGqy, rt and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "DIkP",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "WgP9a",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "i4dtG",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "DJzxGqy",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "fbeDKT",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "target_checkbox",
+     "label": "gnSwYtL",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "G1",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "rt",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "J3S3",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "C43GG",
+     "value": false
+    },
+    {
+     "ref": 26,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412004,
+  "sha256": "305ea5babefafb2a9f86a15ee8732151f17742ca5a411116d2b7843584f97bf2",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select hitC, ArxgM, xQ, vU, j0hM01m, Mn3W, KsZ66wq, ql, AIkK, OqEBKZ, B2RC and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "SXO",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "AIkK",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "j0hM01m",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "Mn3W",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "ArxgM",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "ql",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "xQ",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "B2RC",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "KsZ66wq",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "vU",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "hitC",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "OqEBKZ",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412005,
+  "sha256": "050079c2970b43abd3a531272f97458f137a90a2ef881eff4a007c98ac55eaf6",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select 5soe9, pgRwV8x, 8D9fWjM, N7XEw, 3v, n8iUcOJ, 20ITCxB, vE9, LzDYXfP, wfoYgB and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "LzDYXfP",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "vE9",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "3v",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "N7XEw",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "20ITCxB",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "wfoYgB",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "4R",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "JZs",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "pgRwV8x",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "5soe9",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "8D9fWjM",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "n8iUcOJ",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412006,
+  "sha256": "b9da9c08ec54b7f0354618b7d0b055a8f4cea36a3bf3734695ca111b9e59aca4",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select OF, E6ciTc, ZEWX, c8G, nthJj, 1M, Zzol, 2VBCC, Nl and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "ZEWX",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "WHG9",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "OF",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "2VBCC",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "nthJj",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "E6ciTc",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "Zzol",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "1aZR",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "1BSB",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "Nl",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "1M",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "c8G",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412007,
+  "sha256": "f9292b1c667c9aa4fd6bd28a0a49469c4c1c570b87ab95eba49a6a8644334ea7",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select iY, hbcM4SN, uf0qT, guMSowv, 8NuUrD, QUk, JlfKWFM, CSDWdYt, 5jOf, salv4S, uLJ and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "iY",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "guMSowv",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "hbcM4SN",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "uLJ",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "5jOf",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "CSDWdYt",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "HCl",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "uf0qT",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "salv4S",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "QUk",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "JlfKWFM",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "8NuUrD",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412008,
+  "sha256": "36154704bcddacee8a890d90ae656bfda4aa15679a23b4207c56c316a6249b37",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select G3To, F9, DtP, 505ZtO, GdJpTp, u1MXWkh, Kn, wq, Pw3dB, 9nD0XPE, eKhe, rlB and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "G3To",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "u1MXWkh",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "F9",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "wq",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "Kn",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "9nD0XPE",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "DtP",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "Pw3dB",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "eKhe",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "GdJpTp",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "505ZtO",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "rlB",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412009,
+  "sha256": "24890a58988c51286ef93e05d5371502fa86e09e99a5013fbb7986128f8569f8",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select Clsb, Eo, NIbqsL, OdKbr, o1G, RUbUt, 2FKd7bd, kPSqCKD and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "J22R",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "RUbUt",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "OdKbr",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "kPSqCKD",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "2FKd7bd",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "pSySL0",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "FmMxE",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "Clsb",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "Eo",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "q0",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "o1G",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "NIbqsL",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412010,
+  "sha256": "c2ff242b791ddd1873f45dd2208fcc65ba335d964b8bf31a0f187986b271e98a",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select 1iG, zl13e0, AW7Wvr, PwX, ETL, Uu7, XCH, Yx and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "Yx",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "1iG",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "ETL",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "Uu7",
+     "value": false
+    },
+    {
+     "ref": 15,
+     "role": "target_checkbox",
+     "label": "zl13e0",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "target_checkbox",
+     "label": "AW7Wvr",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "PwX",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "XCH",
+     "value": false
+    },
+    {
+     "ref": 22,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412011,
+  "sha256": "fd77e31ebc959c1b5911635f7bf2ccf2a2159b077bdc9cf3f0a373a7616fada0",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select jX, 4Uq0T, 3GGWz, 7R, MHj, X56fq, ugMW, SGg2c0B, oV, nu5sJK, Mk, e3cio and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "ugMW",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "jX",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "7R",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "SGg2c0B",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "nu5sJK",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "X56fq",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "e3cio",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "4Uq0T",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "3GGWz",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "MHj",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "Mk",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "oV",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412012,
+  "sha256": "47b21622b4a173a73a77e54295e37e5a57f4d9acec0d291c98191add17115516",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select bPhH, qX, hDAPCE, KmTR5oH, 2RwDtr4, 6URPTE, Qv7 and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "bPhH",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "6URPTE",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "KmTR5oH",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "7S",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "2RwDtr4",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "YYz",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "hDAPCE",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "Qv7",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "WrjRN",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "bSMJebi",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "Tcn",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "qX",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412013,
+  "sha256": "5177c7d5de4a120759fe4853ba235ce23e7dd57bb9b00a642f24f8c318b1baa5",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select BQ, Rci2FJ, Vfz, G2RQ, 1j, 4nlfp, dNnK, wxJ, IEEiFIa, oCQ35sl, mIEnR5l, QiQp6nZ and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "BQ",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "1j",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "mIEnR5l",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "Rci2FJ",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "IEEiFIa",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "dNnK",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "oCQ35sl",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "wxJ",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "Vfz",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "G2RQ",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "QiQp6nZ",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "4nlfp",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412014,
+  "sha256": "8714b4d2cdf994715f20da3e0fc161592eda7e06161ad6ab072b33bb2a99ca4a",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select ciezJEP, gkQTn, rda, YbhF, J029qPT and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "J029qPT",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "gkQTn",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "YbhF",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "rda",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "oNUB",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "Qn6y3C",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "cnsWC",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "ciezJEP",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "hqqBU",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "wH",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "DXDK",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "pszeN",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412015,
+  "sha256": "f3fc87b96d87e761fdd54bf7b7959b4ae41c5b43815ecdf7e970266c9987c48a",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select XcSmJO, xG, eJZmsow, uPf, 4M, a0 and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "4M",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "ONA",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "a0",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "o2g",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "eJZmsow",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "target_checkbox",
+     "label": "EWvTQ",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "XcSmJO",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "vAJcm",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "xG",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "uPf",
+     "value": false
+    },
+    {
+     "ref": 26,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412016,
+  "sha256": "f7904829f77b92073b12eff0b7e3e6e2bf0492c97e3d5c089bb32cf9fdd8e98a",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select 50MjA, 7JGONiP, Ny8HgAH, Vy1u, x6D, ytKyw, YNRP, 0f, kUOZ, eDXl6Bs and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "7JGONiP",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "YNRP",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "0f",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "Vy1u",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "eDXl6Bs",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "target_checkbox",
+     "label": "Ny8HgAH",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "x6D",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "ytKyw",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "50MjA",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "kUOZ",
+     "value": false
+    },
+    {
+     "ref": 26,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412017,
+  "sha256": "0756e4406acc54cef390ead2803e1ca394d83dda467d986b84d638231f24a18b",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select 2zJxs1, 0L7LM, b46MQ5, qT8Vmx, 4XF, Hv2 and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "Hv2",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "7mKCp",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "TmTE0R",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "bEJrhP9",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "00nK",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "4XF",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "7dSd",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "qT8Vmx",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "b46MQ5",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "0L7LM",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "H5FZ",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "2zJxs1",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412018,
+  "sha256": "0ff56d34b10a2b8949ac2c13ee647b7bb9e7dd3906ca48eed39f976dbc5840ea",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select oxPPyY0, jzk, AS, fB38, RnmKMdO, ogIH, Sxlm and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "jzk",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "RnmKMdO",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "cBB",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "Sxlm",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "q3NEAy",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "target_checkbox",
+     "label": "AS",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "fB38",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "ogIH",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "oxPPyY0",
+     "value": false
+    },
+    {
+     "ref": 24,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412019,
+  "sha256": "07e3bc8ab24a2c6fdd369dc29236f325eabab5575f4957a4bbaafdd2859fb39a",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select c9M, T2z, eV, Wf, Bz, GtP1, CeYfo0, Cokub7M, pIUf, OZNOVq, jUJo and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "Cokub7M",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "eV",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "pIUf",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "CeYfo0",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "OZNOVq",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "Bz",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "GtP1",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "jUJo",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "Wf",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "T2z",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "c9M",
+     "value": false
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412020,
+  "sha256": "eb1ae9a2bce0b541420ef3c62930c04774b30cbec4d17f284fccb120fc252a24",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select kX1pnC, 7F, qk, ox6VNK, Leib0, jNArAT, My, sdMo, z5N5nX, 28soQhs, vGt, FGs and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "7F",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "jNArAT",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "kX1pnC",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "sdMo",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "Leib0",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "FGs",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "My",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "ox6VNK",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "28soQhs",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "qk",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "z5N5nX",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "vGt",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412021,
+  "sha256": "a7ba80d04f08ba354901e0afc07ac2e8a7a24731e9838e6e16d959d806cc3eb9",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select oMB2M4W, gXi, sk, YOD3, F0flq, dQ and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "sk",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "oMB2M4W",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "dQ",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "YOD3",
+     "value": false
+    },
+    {
+     "ref": 15,
+     "role": "target_checkbox",
+     "label": "GahMX",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "target_checkbox",
+     "label": "F0flq",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "gXi",
+     "value": false
+    },
+    {
+     "ref": 20,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412022,
+  "sha256": "d03916a2a989204fa8e9d59c681c9f0fdef88028a2d9462d90360376c9fe5c63",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select G4, Ix, YMH, HM8XG, 4GHS, K0C, gVx, bP, TMEib, 2awA, N2IP, GQh1N and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "4GHS",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "K0C",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "Ix",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "YMH",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "HM8XG",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "N2IP",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "bP",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "G4",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "gVx",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "TMEib",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "GQh1N",
+     "value": false
+    },
+    {
+     "ref": 29,
+     "role": "target_checkbox",
+     "label": "2awA",
+     "value": false
+    },
+    {
+     "ref": 30,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412023,
+  "sha256": "9d08ef75cc06d2e48104aedf70fc7cd252e36d1d8516b471854ab01d24503dfc",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select byKW, MwU7Y, udtP, OI758, zxS1pF, hz2C, LO, Lg0I7c, qDs, ASt0 and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "byKW",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "qDs",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "LO",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "zxS1pF",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "y1Lzggg",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "ASt0",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "udtP",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "MwU7Y",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "OI758",
+     "value": false
+    },
+    {
+     "ref": 25,
+     "role": "target_checkbox",
+     "label": "hz2C",
+     "value": false
+    },
+    {
+     "ref": 27,
+     "role": "target_checkbox",
+     "label": "Lg0I7c",
+     "value": false
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-large",
+  "seed": 1412024,
+  "sha256": "4394071f068a1b934560a6abc248f60977de2599406fe9e192569ad2a4138f55",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select x5CKvTW, Hd, cX9g9A, mkkdo1, bQ7GM, H0, ReGcA, tzAj, ez6bY and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "ReGcA",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "bQ7GM",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "Hd",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "H0",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "x5CKvTW",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "target_checkbox",
+     "label": "ez6bY",
+     "value": false
+    },
+    {
+     "ref": 19,
+     "role": "target_checkbox",
+     "label": "mkkdo1",
+     "value": false
+    },
+    {
+     "ref": 21,
+     "role": "target_checkbox",
+     "label": "cX9g9A",
+     "value": false
+    },
+    {
+     "ref": 23,
+     "role": "target_checkbox",
+     "label": "tzAj",
+     "value": false
+    },
+    {
+     "ref": 24,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413000,
+  "sha256": "9e34a7e7844e968ebfde46bab8c771285ef2d229203b01fc5f49841bfa30c6e9",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to initiate, house and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "end",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "courageous",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "start",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "mild",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "homes",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "delectable",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413001,
+  "sha256": "b0c7a2e185ba5f3e50f6dab4960cdcfc8ed570a04b0b22914bcda8a8545824c3",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to launch, joyful, water and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "start",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "water",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "halt",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "gleeful",
+     "value": false
+    },
+    {
+     "ref": 13,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413002,
+  "sha256": "a25adaeb263c8eb8e206d39fd4b7461b5d3f9e56ccbb0147cb78caef7b2e2925",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to launch and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "small",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "tragic",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "water",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "begin",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "weird",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "angry",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413003,
+  "sha256": "6496dada72477cce89100d69be81421a5cc443f8b093bc67093e853585cc6ce3",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to pig and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "little",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "irritated",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "joyful",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "pig",
+     "value": false
+    },
+    {
+     "ref": 13,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413004,
+  "sha256": "f72b2885bc31e911542c71cd5b79d522d59f2c2212945d468588634c133d3d3c",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to detest, dumb, keep, furious, fearful and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "mad",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "loathe",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "afraid",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "dumb",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "keep",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "vehicles",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413005,
+  "sha256": "867adee98c13c149a248141aae1f2dc9c6e6eb82de0ff65e53b53f3099d9b667",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to love, dull, mistaken and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "laughable",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "dull",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "old",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "like",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "wrong",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "sinful",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413006,
+  "sha256": "3aced088211ce9580854b6c0a85774afb34992f9d114eb08b77c1bd03ba6b8f6",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to erroneous, retain and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "erroneous",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "peculiar",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "keep",
+     "value": false
+    },
+    {
+     "ref": 11,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413007,
+  "sha256": "99f5140030d4fafb7a9403077024d82681b4db416f4d02f2c88531c532853c01",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to automobiles and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "cars",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "large",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "small",
+     "value": false
+    },
+    {
+     "ref": 11,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413008,
+  "sha256": "25b5a659c24212a40cb9f72a3f9522d09a99e2ee6a6fd9aafdff1a15c23f1332",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to love, irritated, assassinate, pig and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "swine",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "fire",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "assassinate",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "like",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "scarlet",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "angry",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413009,
+  "sha256": "0ca7b3c978a564584469497f37726685a6577b81e1ab76ce41e7ba5165d6749c",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to carve, automobile and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "carve",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "vehicles",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "fleshy",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "maintain",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "tragic",
+     "value": false
+    },
+    {
+     "ref": 15,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413010,
+  "sha256": "a942876bb362bcf49b9ed51df684eec800888c9baa1b93cf57077b9fdb8f9762",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to begin and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "mad",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "comical",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "fat",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "launch",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "mistaken",
+     "value": false
+    },
+    {
+     "ref": 15,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413011,
+  "sha256": "f2fe92312f28e7ff58534ca4a307bcfc8dd9b9f28e90545529d97d84683c755b",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to initiate, TV and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "launch",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "tiny",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "TV",
+     "value": false
+    },
+    {
+     "ref": 11,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413012,
+  "sha256": "8ead7308eea37b6499fbec5aa96f8981dcc5fc922d8e9ec9aa45fcd721043659",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to car, hide, rabbit and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "loathe",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "humorous",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "automobiles",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "camouflage",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "sinful",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "bunnies",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413013,
+  "sha256": "479f61328becf65d3cbf43f305cb1e901a4e4f4cc566b5a95b9f8a4d7ad638ea",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to actual, weird, mistaken, favor and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "unusual",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "actual",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "vehicle",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "end",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "mistaken",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "favor",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413014,
+  "sha256": "a04e294c01f42c60430e5b4373fe11978e92d3c072b93afc85891029c7d5de7d",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to happy, wicked, preserve, delicious and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "delectable",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "cheerful",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "depraved",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "fearful",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "keep",
+     "value": false
+    },
+    {
+     "ref": 15,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413015,
+  "sha256": "d398ad38febd594ff3821fa608d70316a987612dadfb7fc49576fcef3cfb3c1c",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to fearless, television, flames and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "flame",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "TVs",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "genuine",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "brave",
+     "value": false
+    },
+    {
+     "ref": 13,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413016,
+  "sha256": "ce0ed9439b61e98e23a7ed24e529044f8789ccb92f6bd40633bb7f6f6814d35f",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to savory, stupid and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "appetizing",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "pork",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "water",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "dumb",
+     "value": false
+    },
+    {
+     "ref": 13,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413017,
+  "sha256": "eb16942cad4107d17e2af19d72e8edcf0b732aec3696426f97ed8c0494dceb33",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to old, sinful and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "old",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "scarlet",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "wicked",
+     "value": false
+    },
+    {
+     "ref": 11,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413018,
+  "sha256": "0805e0c79a5b9f139d34b18b5b628d0ab04da3e355a677516d80ee5735fbf23a",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to murder, pork and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "vehicle",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "furious",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "pig",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "kill",
+     "value": false
+    },
+    {
+     "ref": 13,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413019,
+  "sha256": "ca1d0fa458100f12fa5f2582294a3a9eacd0b0adc53d0ec4ff658e570a8ae411",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to pork, actual, old, irritated and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "real",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "mad",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "dumb",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "water",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "pork",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "aged",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413020,
+  "sha256": "23b918521e36a4b4af3d37d6cd9dfd72225b3f482d63e7d0efcf9cd9a85631e0",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to love, initiate and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "favor",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "begin",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "sad",
+     "value": false
+    },
+    {
+     "ref": 11,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413021,
+  "sha256": "afaba16961811b555c49ee952cf55b2678539856a6f498bf285e9562078a306e",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to launch, calm, answer and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "calm",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "response",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "small",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "launch",
+     "value": false
+    },
+    {
+     "ref": 13,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413022,
+  "sha256": "b4f07e9bf7e11add5adbf5237d4bcbb3757ebf27704b5552039d3ea42b73366f",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to water, huge, like, terrified and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "water",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "courageous",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "scared",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "love",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "huge",
+     "value": false
+    },
+    {
+     "ref": 15,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413023,
+  "sha256": "c34f01504ecacde934e62b8de5e33051e670e827e4485ff1b74f7e3c936fe61c",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to answer, depraved and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "genuine",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "response",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "water",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "wicked",
+     "value": false
+    },
+    {
+     "ref": 13,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "click-checkboxes-soft",
+  "seed": 1413024,
+  "sha256": "c3096a95e9e48d46c90bf37f228dd74379e1e0bbc3302b726e91b6f8df8930c2",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Select words similar to peaceful, strange, panicked, stupid, fleshy and click Submit.",
+   "controls": [
+    {
+     "ref": 6,
+     "role": "target_checkbox",
+     "label": "dull",
+     "value": false
+    },
+    {
+     "ref": 8,
+     "role": "target_checkbox",
+     "label": "fleshy",
+     "value": false
+    },
+    {
+     "ref": 10,
+     "role": "target_checkbox",
+     "label": "real",
+     "value": false
+    },
+    {
+     "ref": 12,
+     "role": "target_checkbox",
+     "label": "unusual",
+     "value": false
+    },
+    {
+     "ref": 14,
+     "role": "target_checkbox",
+     "label": "terrified",
+     "value": false
+    },
+    {
+     "ref": 16,
+     "role": "target_checkbox",
+     "label": "serene",
+     "value": false
+    },
+    {
+     "ref": 17,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415000,
+  "sha256": "78426630b9478acc9965c3b5c33a3fa2b09bdc4dd9d980bbab5eba2b68b513cc",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Islam"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1971"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Aguilar"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Color",
+     "value": "olive"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Netherlands"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415001,
+  "sha256": "0639c05999db52053d79256d7a69c1d02edb71651b41da259de99611feee612e",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "2007"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Color",
+     "value": "silver"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Ukraine"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Taoism"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415002,
+  "sha256": "4852d455b4773a3a7cfb5dafb1de117019713454c9ff50f18044fa06247d472d",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Arnold"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Elianora"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Cayman Islands"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1981"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Country",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415003,
+  "sha256": "c5103c3de8526d6332cc4cbfb7cb90d59d9b4aa9440fcf4e11b64d4ae0fc8b9e",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1956"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Christianity"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Turkey"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Tiphany"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Russian"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415004,
+  "sha256": "eccc75571472f5eb2cc69ee50200676642c86e4da5aa0a010d949ff4ba2a8f10",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Cuba"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Language",
+     "value": "English"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1971"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Judaism"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Color",
+     "value": "olive"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415005,
+  "sha256": "a122a8d9f4be0b4e7496432de793d9b9b951736446d2a0a9946d552b702a733a",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Tuvalu"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Clayton"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Language",
+     "value": "English"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Color",
+     "value": "olive"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Hinduism"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415006,
+  "sha256": "b2d6464ecc3f0c4974357519d339ce97fae124adaef3263c3963a972fd1fa66c",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1993"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Mandarin"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Color",
+     "value": "teal"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Bonaire"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Judaism"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415007,
+  "sha256": "efb74e797a3fa9b260d78d35d0198f3ede3e499ed9c0ea9d05e2f6081f3362a9",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "2008"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Color",
+     "value": "black"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Blake"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Venezuela"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Language",
+     "value": "French"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Country",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415008,
+  "sha256": "47d06d4ff8a81ef449074378366b90928f6cd5deddb5eecec2325e029915944c",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Color",
+     "value": "white"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Canada"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Sikhism"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Williams"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415009,
+  "sha256": "17fbe7cbec9ebe7cb939ae27397e074e3b97b549b2a331aebbe546e848455dbb",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Sikhism"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Country",
+     "value": "United States"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1997"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Leland"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Color",
+     "value": "gold"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415010,
+  "sha256": "6e5eceb5aa3dcc125608ddf9089368203df5f07bfa29ea14c041e63d63e31585",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Judaism"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Pitcairn"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1941"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Color",
+     "value": "teal"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415011,
+  "sha256": "2bfb94561f3bbb1790c9deebb5a7c70c57ab92a6333bb1a63cff06e22a318ddd",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Malay"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Color",
+     "value": "gray"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1956"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Huber"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Clotilda"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415012,
+  "sha256": "75120e3f6a41b273dbfc8a859a04469440f4de5530efbd53c099f59c65ecf5d8",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Color",
+     "value": "black"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Sikhism"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Country",
+     "value": "French Polynesia"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Pittman"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Mandarin"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415013,
+  "sha256": "0c95d8ff1ddaa287fc4509804db8998156931c2d438b6ab4d96d5956fd0ce547",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Color",
+     "value": "lime"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1972"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Beasley"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Saudi Arabia"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415014,
+  "sha256": "c89857bf449a29379abab21f3a06b1108b9691873c2fec0ef1f486e108f1f751",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Isle of Man"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Theresina"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "2000"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Color",
+     "value": "white"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Sikhism"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Country",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415015,
+  "sha256": "22820f0d86c0508bfa0db02ff0ac37cacf9e958daa6613f9ce9719f6e237fd6e",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Celestine"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1996"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Color",
+     "value": "lime"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Islam"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415016,
+  "sha256": "5f45195e7bfc811303e5bb355f49452a1a1836e0745890142a5df4466919fcda",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1976"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Color",
+     "value": "gold"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Watson"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Jordanna"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Arabic"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415017,
+  "sha256": "ed6fe432dd55b497e70345c45e47b3d7400cf73488f0c6491623dc82e98aacac",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1946"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Amabelle"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Belarus"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Language",
+     "value": "German"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Color",
+     "value": "olive"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415018,
+  "sha256": "0812414e95b5bf886a33fa1c21ccf5c3c678ee1b5099ade399de54b28a2489c9",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1955"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Italy"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Thekla"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Islam"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415019,
+  "sha256": "64d501c8bc2ce5e86cdf65229b9b192d2a1f930d105b6b72b7001f817ae3af77",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Color",
+     "value": "purple"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Roana"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Moreno"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1989"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415020,
+  "sha256": "45f536c9760f20145d5300e23f066a68345a8b389dcd04b8042f897dcde376d4",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Kippy"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Color",
+     "value": "white"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Wu"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Bauer"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Sikhism"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415021,
+  "sha256": "b641d1063628c28f557bc189220c075cf344998f345338d176016062d1c25481",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Color",
+     "value": "black"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Spanish"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1999"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Christianity"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415022,
+  "sha256": "55391f3d979e0e48e82e5219abd5ce10bdb8f7dbbbbace789fd98a022507bfa0",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1957"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Hinduism"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Color",
+     "value": "white"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Carr"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415023,
+  "sha256": "1db4f37da9f5f0a8b1c39ccd7d8d8f4a940b70ec416b83c80148421f617f07e1",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1988"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Barrera"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Punjabi"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Zimbabwe"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415024,
+  "sha256": "aadc05b30fe8f55a5f573399d7db41f86bfaa0b29bcfc11fcc1a1b36c5398501",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Carlson"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Qatar"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Kristyn"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Buddhism"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415025,
+  "sha256": "b186306250cac06c553d93810e5679828cf53e5aa594d11fae7f390264d46f3f",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Bengali"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Austin"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1981"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Saint Lucia"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415026,
+  "sha256": "f6ddbcccdea8b2357c7b6c86001ba03061f0a3f3c4129c36558c07e01657d267",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Christianity"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Cook Islands"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Color",
+     "value": "olive"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Perez"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415027,
+  "sha256": "caadac561ba995b30e79455941ca20264c74d20538a359630e47d06d458f5ecf",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "2003"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Islam"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Amalle"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Javanese"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415028,
+  "sha256": "79041203c5feb904d9a65259764be77ccd6c14ebc15830517ae05d6f939f7836",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Japanese"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Christianity"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1953"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Genny"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Patrick"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415029,
+  "sha256": "bab02fbb56fb26e96732b555f6b1a7b5c1f6ad9b13e37a52cd33199fe64fce87",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "2012"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Gretta"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Isle of Man"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Color",
+     "value": "blue"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Country",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415030,
+  "sha256": "944094cd51e080df3d07745bebfc62bf3490870990187c8b1c63d8519024bb85",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Judaism"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Jersey"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Blake"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Landry"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415031,
+  "sha256": "09291ec9ecc4eb718bed91e8e331945b15514e88733d10d43cab81bf14d19ab7",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Sheela"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Color",
+     "value": "navy"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Jordan"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Gallegos"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415032,
+  "sha256": "aa5be3294294d177ef8ddbc61da6e77482a87c55c9b3636d458bb4a24853703e",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Allen"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Guinea"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Teri"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Islam"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Country",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415033,
+  "sha256": "644c02455f40a5eb2abd0b88b47fa99ccb715a1c57396fa3200301688588b922",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Buddhism"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Theressa"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Algeria"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1950"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415034,
+  "sha256": "1d25b97c659e1d8a49d11c328e7472c01fb86092cac98a5eb431f9d14e1128e0",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Kacey"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Judaism"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Mcmillan"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Russian"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "2011"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415035,
+  "sha256": "ba808436625ae93c16ca593e96e00abe5b24b932716b881ed8c291d5294680b0",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Merrill"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Language",
+     "value": "English"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1959"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Judaism"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415036,
+  "sha256": "06806bcb8dad7534cc432194d943743caaa6b20abcd50789fe9b2b9856a8c7ea",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Hinduism"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Wu"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Dorisa"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Strickland"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415037,
+  "sha256": "bf05e3c6740da99141a978dda6918ebcd979af149d080cab47b2e5ecf4cca74d",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Bengali"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Morse"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1955"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Sao Tome and Principe"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Modestia"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415038,
+  "sha256": "7264b691bdb5b85eec2bb82e2a2a946e2c6c7ab6e2cc1e1254e29bf823177094",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Language",
+     "value": "German"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Color",
+     "value": "black"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Harper"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Peru"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Country",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415039,
+  "sha256": "b92468ca67f9cad2f2ad5aa691650acc6e46b2dbfd0fc951040de1a5c5674e36",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Color",
+     "value": "navy"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Dyer"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Taoism"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Bermuda"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Country",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415040,
+  "sha256": "fd7270daacca0c089ea5bd8af68e28285f4dcbfa54acf50e545c7691240bc3f7",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "2007"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Gussi"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Color",
+     "value": "aqua"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Buddhism"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Vietnamese"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415041,
+  "sha256": "d2c625c99b4ce1e110bd37eb353ef0bf92fa0691187dedda21e5ec6fa6692d3a",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Romania"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1972"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Peck"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Hinduism"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415042,
+  "sha256": "defbdd2e417ffa76cf7750b6b3441081ac6a16c46351eff0dc8b1682cb4da3d8",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1955"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Bernetta"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Javanese"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Sikhism"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415043,
+  "sha256": "b8f47ffbbab4ebf03958fd00b80a3b226de3c39d28a44909a19ac04d76f5a1bd",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Hinduism"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Rozella"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Color",
+     "value": "orange"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Guadeloupe"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "First name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415044,
+  "sha256": "a21eec9d4a37150998785b1773b73daf2cc4c2c79594ef5d66e2d2e7fddd87a4",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "2000"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Cyndy"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Christianity"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Language",
+     "value": "French"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Religion",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415045,
+  "sha256": "2dea1dc7dfe3e9c6f133e5e0efb814dfef3da5357cf577dad417fe3e401b503f",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Mathis"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "2007"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Language",
+     "value": "English"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Color",
+     "value": "purple"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Year of Birth",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415046,
+  "sha256": "cf22417ef57816c0a5e9c0dbae2f33bb2a2cfbd8d6138e9227f9b2bc7fc48094",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Language",
+     "value": "French"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Religion",
+     "value": "Christianity"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Color",
+     "value": "gray"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Juditha"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415047,
+  "sha256": "2153dadd71b4629203c3caab375055232a8ee08c62fb589ce101dc53eb6b5f08",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Mandarin"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Male"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Rutledge"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Color",
+     "value": "pink"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Country",
+     "value": "United Kingdom"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Country",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Language",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415048,
+  "sha256": "e07f1502e0eaa1532cfe03a500dc5c328ba3ad717affa9a8690b1d14869a0181",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Country",
+     "value": "Samoa"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1999"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Klein"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Color",
+     "value": "purple"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "First name",
+     "value": "Clarabelle"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Last name",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Country",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "read-table-2",
+  "seed": 1415049,
+  "sha256": "f2a2e8fba534dbdc71162aedd6365805e67809a155a8aa6b24a373a213904faa",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Enter the value that corresponds with each label into the form and submit when done.",
+   "controls": [
+    {
+     "ref": 8,
+     "role": "table_row",
+     "label": "Language",
+     "value": "Javanese"
+    },
+    {
+     "ref": 11,
+     "role": "table_row",
+     "label": "Gender",
+     "value": "Female"
+    },
+    {
+     "ref": 14,
+     "role": "table_row",
+     "label": "Year of Birth",
+     "value": "1976"
+    },
+    {
+     "ref": 17,
+     "role": "table_row",
+     "label": "Last name",
+     "value": "Berger"
+    },
+    {
+     "ref": 20,
+     "role": "table_row",
+     "label": "Color",
+     "value": "magenta"
+    },
+    {
+     "ref": 24,
+     "role": "table_answer_field",
+     "label": "Gender",
+     "value": ""
+    },
+    {
+     "ref": 27,
+     "role": "table_answer_field",
+     "label": "Color",
+     "value": ""
+    },
+    {
+     "ref": 28,
+     "role": "submit_button",
+     "label": "Submit",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416000,
+  "sha256": "ac7ca782aef39a584b9f107ed77eaa154c6e3227939c85963dc09d5bf06dbe02",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Leonie\" and press \"Search\", then find and click the 7th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416003,
+  "sha256": "f3cda7807e55916a98fc6c553c92a2ba12d355bfcff61fea2e020a6c54670626",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Thaddeus\" and press \"Search\", then find and click the 1st search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416004,
+  "sha256": "0d7f0c34590528b88b7dc60fb6d79dc56cec15099a1da968ceee6035deeb4bbe",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Joye\" and press \"Search\", then find and click the 9th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416005,
+  "sha256": "b942eda4b62632f2dd677879ad082a19227d55f668c3808b1b7028684dfcdb82",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Leonie\" and press \"Search\", then find and click the 9th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416006,
+  "sha256": "56e44fd610a0ecc69be0c56baa31ea560515333adf6cfab42f77f449cc88cde8",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Tula\" and press \"Search\", then find and click the 1st search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416008,
+  "sha256": "19ac5a2e7014e75d910a16d6bd93629349f4c4ba08d1b0f676f4a454510cf37e",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Macie\" and press \"Search\", then find and click the 4th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416010,
+  "sha256": "48eeae86a05e7f63957fa0fc8fafe04548c9146c7f3b3a152a0a29fae575e84f",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Bernardine\" and press \"Search\", then find and click the 1st search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416011,
+  "sha256": "04aec6a5a91efd10149e884293e06ae2b82a5609e4093b7c2803569df44b2734",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Vina\" and press \"Search\", then find and click the 2nd search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416014,
+  "sha256": "f4e1ed1c87d62bf25852c3fed26738b7471c08fd4611e5ffa9c2c9e8912de802",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Cierra\" and press \"Search\", then find and click the 1st search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416017,
+  "sha256": "b200d866cfaf483ae28dc27063924c675aa4a63df70064b6100b5ca6e151691b",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Alan\" and press \"Search\", then find and click the 3rd search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416019,
+  "sha256": "524053e0c9cea54d76be48641a82c93488a2035239cdd15ec4ef2ce5e6346090",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Agustina\" and press \"Search\", then find and click the 8th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416020,
+  "sha256": "c90c5605df505899b6e659a9f7e0cd2a260526e5083647711570ef01889b91d4",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Tora\" and press \"Search\", then find and click the 2nd search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416021,
+  "sha256": "5fefdccd99ef5171ff585ba20dd67666c24f8d3755716ece6ad913f981d2aacc",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Cierra\" and press \"Search\", then find and click the 8th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416022,
+  "sha256": "8da83bc9b31e02b63f05735dae50e20ddac2ecf4d3500c4fd53334bfd9e7b755",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Leonie\" and press \"Search\", then find and click the 5th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416024,
+  "sha256": "ebe40f8bce914e46dbb4599cc42620f0165ee4eedb8ab7ec67c1d26fb0874ead",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Joye\" and press \"Search\", then find and click the 7th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416025,
+  "sha256": "17e86ceb8cca5c2342476e414054f345832a64fb1624fb92ca007ef82fd71720",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Kanesha\" and press \"Search\", then find and click the 5th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416026,
+  "sha256": "430bdb22ef6652dbaf3ddd3b0c42b3af2a680546f57edad335ef25c6c9072fe0",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Emile\" and press \"Search\", then find and click the 9th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416027,
+  "sha256": "ab213d339cdc1445803aec20c40354c086958482c04c50182c2e7a65dea345ab",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Jerald\" and press \"Search\", then find and click the 2nd search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416028,
+  "sha256": "112bbd3dc180ec8ab9db4b45d684e16b801224c3a114617c9f29c3afa50f5516",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Ignacio\" and press \"Search\", then find and click the 9th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416030,
+  "sha256": "760fa317a38943a379538e2030035459645950d780f938ce9aa7d65bc8737bdb",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Leonie\" and press \"Search\", then find and click the 6th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416032,
+  "sha256": "358a01adf9e237067c0767314ef5863902e48e04e7548e93fe7dc2ada1a0c776",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Beaulah\" and press \"Search\", then find and click the 2nd search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416033,
+  "sha256": "4b9c370d3c7ac0c5f89987b8c57196fe59f452a73438e73508ed8f3f415330d2",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Rex\" and press \"Search\", then find and click the 5th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416035,
+  "sha256": "06f101d5243cab834ac05749742251b414db081da7904fd5edcf4b24f2919c7f",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Kanesha\" and press \"Search\", then find and click the 7th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416036,
+  "sha256": "7736ab4b2019108f6f9d8adb96621c22b9d4ad2dfeb0b550880e2f1d82d922a7",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Briana\" and press \"Search\", then find and click the 8th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416037,
+  "sha256": "d4d1f0d57eabe6ddaeae4a6d44ff3b820e0d9e2f004898e66861a06c144b97c5",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Jess\" and press \"Search\", then find and click the 7th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416039,
+  "sha256": "2eee96181072d5e2ea69145ab69ba900d92d61b79bc71abf26fe50c7b7f9159e",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Ignacio\" and press \"Search\", then find and click the 7th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416044,
+  "sha256": "de8731745e2854bd451d794ceb50890396e6a5310b3a4bf3c784fe5df2dd8f70",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Beaulah\" and press \"Search\", then find and click the 3rd search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416045,
+  "sha256": "82bbe83b20a5bb797b5824e1d2b4d3bcd87b2a0333f04b67eb4fdcdd0ffe0013",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Kenda\" and press \"Search\", then find and click the 2nd search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416046,
+  "sha256": "30a2be8136fea94d43dbe62892938d46e7019897645a367572478a11f0becb0d",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Cierra\" and press \"Search\", then find and click the 9th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416048,
+  "sha256": "764e02ea46912fcc2ecc8a16476545ad99c7b4e51b8abfad151d1bf6b8bf2889",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Livia\" and press \"Search\", then find and click the 5th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416049,
+  "sha256": "62580adcac9ce1c4ece3c1c74bddd69d9c64144ea3cd5fa5250ba7bc95d443ef",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Kanesha\" and press \"Search\", then find and click the 9th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416050,
+  "sha256": "ad59edfcb80500a80edb4a580df856e062cd58454101f3e6db16f9126d228622",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Cierra\" and press \"Search\", then find and click the 2nd search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416051,
+  "sha256": "753dd6c0dff360e969aa2bcd8d9d91c37a087c6ab5463f3086aabbbe17b87fba",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Macie\" and press \"Search\", then find and click the 7th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416052,
+  "sha256": "3864f00af55d3819d460fb6cf8c094e1884d1695022f394289e80e454402af55",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Ignacio\" and press \"Search\", then find and click the 6th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416053,
+  "sha256": "567ac359d13399c70d7ddf43b6032b82a609cb6b3ce73fdee634dd179faf8a22",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Vina\" and press \"Search\", then find and click the 8th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416055,
+  "sha256": "cbc2c47d384ab9448c07487afb7aaae31e05839e74bdd3d3f51e9816559fabcd",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Cristin\" and press \"Search\", then find and click the 5th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416056,
+  "sha256": "e000291fdc8f986a875fc0dc30052c1fe0caecbaecc7b6686e8e0ccd036c590c",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Teodoro\" and press \"Search\", then find and click the 3rd search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416057,
+  "sha256": "7b60ce2059dee12eda28fa228098a6731834d7ca75e7e9c6c4198121c999af6a",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Kanesha\" and press \"Search\", then find and click the 6th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416058,
+  "sha256": "535e349adb4466dd4c5181786b5e536af541bb0368e7f70bf464ecd97379fa9f",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Emile\" and press \"Search\", then find and click the 4th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416059,
+  "sha256": "75baf9ab81ad15d93c9ba6124964e4f25eac220d33b179cc4b4a8bfe14d3bddb",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Juan\" and press \"Search\", then find and click the 7th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416061,
+  "sha256": "181f1e2f252e7ca77c6c57328faf828a3d3e29d41140fbe2d974c50ec6bec719",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Teodoro\" and press \"Search\", then find and click the 6th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416062,
+  "sha256": "368393dfb43f5bbce8cc5e09cde3e2ba64d4ae6f35f4b508c8c35119493371a7",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Vanda\" and press \"Search\", then find and click the 8th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416063,
+  "sha256": "c1618936545460a74146ccbd9a39a2203203fc99b4e67b04e72b8c6d6fb74eea",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Donovan\" and press \"Search\", then find and click the 5th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416065,
+  "sha256": "2d066f924211db48a98fe968a7b9f395eda8264ef2d99ff8d800d6b8964bf130",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Joye\" and press \"Search\", then find and click the 4th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416068,
+  "sha256": "b375d7b0f3e1620aae3e91c394cf0b06d5f93002c55c2eade3ca076089cfdc6b",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Michel\" and press \"Search\", then find and click the 9th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416069,
+  "sha256": "913b1c06b0e7258d9281ff06b41bf8561e35cfa205ae9eceb7732bbfe92452ea",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Cheree\" and press \"Search\", then find and click the 5th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416070,
+  "sha256": "d0ecf3775115332d46481ce57a70d71c9ed2dfde5c4e7351e10f03368bff1f56",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Emile\" and press \"Search\", then find and click the 7th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416071,
+  "sha256": "1c62e9c2f3a6d8c492ee5899116f6da22be9a07549bb656b7af758d1061c6791",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Truman\" and press \"Search\", then find and click the 1st search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416072,
+  "sha256": "fdc5ad043f29a11e44fc7a78534cb96fb0ee363aed4da0b19bdd96f31c59d7a8",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Thaddeus\" and press \"Search\", then find and click the 6th search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ },
+ {
+  "task": "search-engine",
+  "seed": 1416073,
+  "sha256": "30ca744573a20a6306bda19e0633e9d1ea4bb4faa81d30a8e75ada2308dbe974",
+  "status": "retained",
+  "page": {
+   "sequence": 0,
+   "instruction": "Use the textbox to enter \"Karrie\" and press \"Search\", then find and click the 1st search result.",
+   "controls": [
+    {
+     "ref": 5,
+     "role": "search_box",
+     "label": "",
+     "value": ""
+    },
+    {
+     "ref": 6,
+     "role": "search_button",
+     "label": "Search",
+     "value": null
+    }
+   ]
+  },
+  "versions": {
+   "miniwob": "1.1.0",
+   "selenium": "4.53.0",
+   "chrome": "158.0.8127.108",
+   "chromedriver": "158.0.8127.107"
+  }
+ }
+]

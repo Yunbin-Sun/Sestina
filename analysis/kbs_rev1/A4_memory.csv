@@ -1,0 +1,13 @@
+model,action,role,n
+M1,check,check,1
+M1,check,checkbox,23
+M1,check,spinner,25
+M1,check,spinner_value,1
+M1,check,submit_button,3
+M1,input,field,170
+M1,input,form_field,1
+M2,check,camouflage_checkbox,2
+M2,check,checkbox,4
+M2,input,field,13
+M2,input,form_field,72
+M2,input,text_field,7

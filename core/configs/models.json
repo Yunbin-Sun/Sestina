@@ -1,0 +1,538 @@
+{
+  "main": {
+    "first": "2026-11-25T00:54:24.220623+00:00",
+    "last": "2026-11-26T00:28:24.732936+00:00",
+    "model": "M1",
+    "parameters": [
+      {
+        "max_completion_tokens": 2048,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "service_tier": "default",
+        "store": false,
+        "temperature": 0.7
+      }
+    ],
+    "provider": "openai",
+    "rates": "luna-standard-2026-11-21",
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  },
+  "replication": {
+    "first": "2026-11-26T03:51:19.768806+00:00",
+    "last": "2026-11-26T08:50:20.228781+00:00",
+    "model": "M1",
+    "parameters": [
+      {
+        "max_completion_tokens": 2048,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "service_tier": "default",
+        "store": false,
+        "temperature": 0.7
+      }
+    ],
+    "provider": "openai",
+    "rates": "luna-standard-2026-11-21",
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  },
+  "runs/kbs_b3_m4_ds3_thinking_miniwob_l120_direct": {
+    "first": "2026-12-09T14:26:30.450565+00:00",
+    "last": "2026-12-09T15:14:15.299517+00:00",
+    "model": "M4",
+    "parameters": [
+      {
+        "max_tokens": 8192,
+        "model": "deepseek-flash",
+        "thinking": {
+          "type": "enabled"
+        }
+      }
+    ],
+    "provider": "deepseek",
+    "rates": {
+      "cache_read_per_million": "0.006",
+      "cache_write_per_million": "0.30",
+      "input_per_million": "0.30",
+      "output_per_million": "1.20",
+      "version": "cli-flat-v1"
+    },
+    "snapshots": [
+      "deepseek-flash"
+    ]
+  },
+  "runs/kbs_b3_m4_ds3_thinking_openapps_all36_direct": {
+    "first": "2026-12-09T14:27:53.660249+00:00",
+    "last": "2026-12-09T15:10:41.425009+00:00",
+    "model": "M4",
+    "parameters": [
+      {
+        "max_tokens": 8192,
+        "model": "deepseek-flash",
+        "thinking": {
+          "type": "enabled"
+        }
+      }
+    ],
+    "provider": "deepseek",
+    "rates": {
+      "cache_read_per_million": "0.006",
+      "cache_write_per_million": "0.30",
+      "input_per_million": "0.30",
+      "output_per_million": "1.20",
+      "version": "cli-flat-v1"
+    },
+    "snapshots": [
+      "deepseek-flash"
+    ]
+  },
+  "runs/kbs_b4_m5_or2_qwen72b_miniwob_l120": {
+    "first": "2026-12-09T11:15:39.324425+00:00",
+    "last": "2026-12-09T12:02:40.316865+00:00",
+    "model": "M5",
+    "parameters": [
+      {
+        "max_tokens": 2048,
+        "model": "qwen/qwen-2.5-72b-instruct",
+        "temperature": 0.7
+      }
+    ],
+    "provider": "openrouter",
+    "rates": {
+      "cache_read_per_million": "0.36",
+      "cache_write_per_million": "0.36",
+      "input_per_million": "0.36",
+      "output_per_million": "0.40",
+      "version": "cli-flat-v1"
+    },
+    "snapshots": [
+      "qwen/qwen-2.5-72b-instruct"
+    ]
+  },
+  "runs/kbs_b4_m5_or2_qwen72b_openapps_all36": {
+    "first": "2026-12-09T11:16:06.074478+00:00",
+    "last": "2026-12-09T12:10:04.748893+00:00",
+    "model": "M5",
+    "parameters": [
+      {
+        "max_tokens": 2048,
+        "model": "qwen/qwen-2.5-72b-instruct",
+        "temperature": 0.2
+      }
+    ],
+    "provider": "openrouter",
+    "rates": {
+      "cache_read_per_million": "0.36",
+      "cache_write_per_million": "0.36",
+      "input_per_million": "0.36",
+      "output_per_million": "0.40",
+      "version": "cli-flat-v1"
+    },
+    "snapshots": [
+      "qwen/qwen-2.5-72b-instruct"
+    ]
+  },
+  "runs/kbs_p1_m1_luna_none_miniwob_l120": {
+    "first": "2026-12-08T13:17:33.622859+00:00",
+    "last": "2026-12-08T17:00:22.415067+00:00",
+    "model": "M1",
+    "parameters": [
+      {
+        "max_completion_tokens": 2048,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "service_tier": "default",
+        "store": false,
+        "temperature": 0.7
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.01",
+      "cache_write_per_million": "0.125",
+      "input_per_million": "0.10",
+      "output_per_million": "0.50",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  },
+  "runs/kbs_p1_m1_luna_none_openapps_e1": {
+    "first": "2026-12-08T13:38:12.760533+00:00",
+    "last": "2026-12-08T14:30:16.348894+00:00",
+    "model": "M1",
+    "parameters": [
+      {
+        "max_completion_tokens": 2048,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "service_tier": "default",
+        "store": false,
+        "temperature": 0.2
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.01",
+      "cache_write_per_million": "0.125",
+      "input_per_million": "0.10",
+      "output_per_million": "0.50",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  },
+  "runs/kbs_p1_m1_luna_none_openapps_orig24": {
+    "first": "2026-12-08T12:47:11.281478+00:00",
+    "last": "2026-12-08T13:37:59.086135+00:00",
+    "model": "M1",
+    "parameters": [
+      {
+        "max_completion_tokens": 2048,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "service_tier": "default",
+        "store": false,
+        "temperature": 0.2
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.01",
+      "cache_write_per_million": "0.125",
+      "input_per_million": "0.10",
+      "output_per_million": "0.50",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  },
+  "runs/kbs_p2_m2_luna_medium_miniwob_l120": {
+    "first": "2026-12-08T15:12:13.525840+00:00",
+    "last": "2026-12-08T16:11:26.812570+00:00",
+    "model": "M2",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.01",
+      "cache_write_per_million": "0.125",
+      "input_per_million": "0.10",
+      "output_per_million": "0.50",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  },
+  "runs/kbs_p2_m2_luna_medium_openapps_all36": {
+    "first": "2026-12-08T15:04:22.687989+00:00",
+    "last": "2026-12-08T15:53:16.381974+00:00",
+    "model": "M2",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.01",
+      "cache_write_per_million": "0.125",
+      "input_per_million": "0.10",
+      "output_per_million": "0.50",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  },
+  "runs/kbs_p2_m3_sol_none_miniwob_l120": {
+    "first": "2026-12-08T16:11:42.302202+00:00",
+    "last": "2026-12-09T02:45:40.206897+00:00",
+    "model": "M3",
+    "parameters": [
+      {
+        "max_completion_tokens": 2048,
+        "model": "gpt-6-sol",
+        "reasoning_effort": "none",
+        "service_tier": "default",
+        "store": false,
+        "temperature": 0.7
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.20",
+      "cache_write_per_million": "2.50",
+      "input_per_million": "2",
+      "output_per_million": "10",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-sol"
+    ]
+  },
+  "runs/kbs_p2_m3_sol_none_openapps_all36": {
+    "first": "2026-12-08T15:53:55.805823+00:00",
+    "last": "2026-12-08T16:34:20.009321+00:00",
+    "model": "M3",
+    "parameters": [
+      {
+        "max_completion_tokens": 2048,
+        "model": "gpt-6-sol",
+        "reasoning_effort": "none",
+        "service_tier": "default",
+        "store": false,
+        "temperature": 0.2
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.20",
+      "cache_write_per_million": "2.50",
+      "input_per_million": "2",
+      "output_per_million": "10",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-sol"
+    ]
+  },
+  "runs/kbs_p3a_sol_medium_miniwob_l120": {
+    "first": "2026-12-09T02:46:32.487483+00:00",
+    "last": "2026-12-09T03:22:20.845295+00:00",
+    "model": "P3a",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6-sol",
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.20",
+      "cache_write_per_million": "2.50",
+      "input_per_million": "2",
+      "output_per_million": "10",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-sol"
+    ]
+  },
+  "runs/kbs_p3a_sol_medium_openapps_all36": {
+    "first": "2026-12-08T15:21:02.539083+00:00",
+    "last": "2026-12-08T16:04:01.687787+00:00",
+    "model": "P3a",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6-sol",
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.20",
+      "cache_write_per_million": "2.50",
+      "input_per_million": "2",
+      "output_per_million": "10",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-sol"
+    ]
+  },
+  "runs/kbs_p3b_astra_low_openapps_all36": {
+    "first": "2026-12-08T16:04:42.024856+00:00",
+    "last": "2026-12-09T00:45:07.219262+00:00",
+    "model": "P3bc",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.40",
+      "cache_write_per_million": "10",
+      "input_per_million": "8",
+      "output_per_million": "40",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6.2-astra"
+    ]
+  },
+  "runs/kbs_p3c_astra_low_miniwob_l120": {
+    "first": "2026-12-09T02:46:32.582553+00:00",
+    "last": "2026-12-09T03:31:23.116393+00:00",
+    "model": "P3bc",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.40",
+      "cache_write_per_million": "10",
+      "input_per_million": "8",
+      "output_per_million": "40",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6.2-astra"
+    ]
+  },
+  "runs/kbs_p4_astra_high_miniwob_l120": {
+    "first": "2026-12-09T04:45:28.662466+00:00",
+    "last": "2026-12-09T05:50:31.154912+00:00",
+    "model": "P4",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.40",
+      "cache_write_per_million": "10",
+      "input_per_million": "8",
+      "output_per_million": "40",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6.2-astra"
+    ]
+  },
+  "runs/kbs_p4_astra_high_openapps_all36": {
+    "first": "2026-12-09T04:45:23.079691+00:00",
+    "last": "2026-12-09T05:29:50.893118+00:00",
+    "model": "P4",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.40",
+      "cache_write_per_million": "10",
+      "input_per_million": "8",
+      "output_per_million": "40",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6.2-astra"
+    ]
+  },
+  "runs/kbs_p4_m2_luna_medium_miniwob_baselines_l120": {
+    "first": "2026-12-09T04:38:58.940075+00:00",
+    "last": "2026-12-09T06:29:40.370979+00:00",
+    "model": "M2",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.01",
+      "cache_write_per_million": "0.125",
+      "input_per_million": "0.10",
+      "output_per_million": "0.50",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  },
+  "runs/kbs_p4_m2_luna_medium_openapps_all36_baselines": {
+    "first": "2026-12-09T04:39:53.876963+00:00",
+    "last": "2026-12-09T06:02:24.823591+00:00",
+    "model": "M2",
+    "parameters": [
+      {
+        "max_completion_tokens": 8192,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "store": false
+      }
+    ],
+    "provider": "openai",
+    "rates": {
+      "cache_read_per_million": "0.01",
+      "cache_write_per_million": "0.125",
+      "input_per_million": "0.10",
+      "output_per_million": "0.50",
+      "version": "openai-standard-2026-12-08"
+    },
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  },
+  "runs/openapps_transfer_formal_main_20261202": {
+    "first": "2026-12-02T04:43:01.186364+00:00",
+    "last": "2026-12-02T08:24:00.995629+00:00",
+    "model": "M1",
+    "parameters": [
+      {
+        "max_completion_tokens": 2048,
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "service_tier": "default",
+        "store": false,
+        "temperature": 0.2
+      }
+    ],
+    "provider": "openai",
+    "rates": "luna-standard-2026-11-21",
+    "snapshots": [
+      "gpt-6-luna"
+    ]
+  }
+}

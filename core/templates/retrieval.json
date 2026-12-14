@@ -1,0 +1,12 @@
+{
+  "version": "template-retrieval-v2",
+  "library_sha256": "5ea2448b99f8db32338446b671e7408b3bb75bf0991d57322bf3b6e2c55f10b9",
+  "model": {
+    "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "weights_sha256": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+    "device": "cpu"
+  },
+  "gamma": "1/10",
+  "threshold": "7/10"
+}

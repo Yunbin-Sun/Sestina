@@ -1,0 +1,48 @@
+{
+  "version": "tgvp-plan-v1",
+  "slots": {
+    "query": {"role": "search_query", "type": "text", "value": "Ada"},
+    "rank": {"role": "result_rank", "type": "positive_int", "value": 8}
+  },
+  "steps": [
+    {"id": "a", "action": "input", "role": "search_box", "inputs": {"text": {"slot": "query"}}},
+    {
+      "id": "b", "action": "click", "role": "search_button", "after": ["a"],
+      "outputs": {"page": {"type": "page_view"}, "passed": {"type": "nonnegative_int", "value": 0}}
+    },
+    {
+      "id": "f", "action": "click", "role": "next_page",
+      "cases": [
+        {"from": "b", "when": {"op": "and", "args": [
+          {"op": "gt", "args": [{"slot": "rank"}, {"op": "add", "args": [{"ref": ["$from", "passed"]}, {"op": "count", "args": [{"ref": ["$from", "page", "results"]}]}]}]},
+          {"ref": ["$from", "page", "has_next"]}
+        ]}},
+        {"from": "f", "repeat": true, "when": {"op": "and", "args": [
+          {"op": "gt", "args": [{"slot": "rank"}, {"op": "add", "args": [{"ref": ["$from", "passed"]}, {"op": "count", "args": [{"ref": ["$from", "page", "results"]}]}]}]},
+          {"ref": ["$from", "page", "has_next"]}
+        ]}}
+      ],
+      "inputs": {"page": {"ref": ["$from", "page"]}},
+      "outputs": {
+        "page": {"type": "page_view"},
+        "passed": {"type": "nonnegative_int", "value": {"op": "add", "args": [
+          {"ref": ["$from", "passed"]}, {"op": "count", "args": [{"ref": ["$from", "page", "results"]}]}
+        ]}}
+      }
+    },
+    {
+      "id": "g", "action": "click", "role": "result_link",
+      "cases": [
+        {"from": "b", "when": {"op": "and", "args": [
+          {"op": "lt", "args": [{"ref": ["$from", "passed"]}, {"slot": "rank"}]},
+          {"op": "le", "args": [{"slot": "rank"}, {"op": "add", "args": [{"ref": ["$from", "passed"]}, {"op": "count", "args": [{"ref": ["$from", "page", "results"]}]}]}]}
+        ]}},
+        {"from": "f", "when": {"op": "and", "args": [
+          {"op": "lt", "args": [{"ref": ["$from", "passed"]}, {"slot": "rank"}]},
+          {"op": "le", "args": [{"slot": "rank"}, {"op": "add", "args": [{"ref": ["$from", "passed"]}, {"op": "count", "args": [{"ref": ["$from", "page", "results"]}]}]}]}
+        ]}}
+      ],
+      "inputs": {"page": {"ref": ["$from", "page"]}, "index": {"op": "sub", "args": [{"slot": "rank"}, {"ref": ["$from", "passed"]}]}}
+    }
+  ]
+}

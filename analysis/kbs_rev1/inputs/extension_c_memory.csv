@@ -1,0 +1,5 @@
+﻿model,environment,arm,slots,native_success,interpretation_failed,free_json_adaptation_failed,unsupported_action,unsupported_field,other_interpretation_issue,exact_catalog_field_value,catalog_field_other_value,field_without_catalog_match,listed_action_and_role,listed_role_wrong_action,unlisted_role_or_action,unavailable,other_syntax,other_issue,native_wins_vs_free,native_losses_vs_free,native_ties_vs_free,native_net_wins_vs_free,native_rate_delta_vs_free
+M1,miniwob,b1_memory,600,367,225,0,224,1,0,0,0,1,0,28,196,0,0,0,1,232,367,-231,-0.385
+M1,miniwob,free_json,600,598,2,0,0,2,0,0,0,2,0,0,0,0,0,0,0,0,600,0,0.0
+M2,miniwob,b1_memory,600,460,98,0,98,0,0,0,0,0,0,0,98,0,0,0,2,139,459,-137,-0.22833333333333333
+M2,miniwob,free_json,600,597,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,600,0,0.0
