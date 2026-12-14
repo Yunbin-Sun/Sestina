@@ -1,6 +1,8 @@
 cff-version: "1.2.0"
 message: "Please cite this software and identify the revision used for your analysis."
 type: software
+version: "1.0.1"
+repository-code: "https://github.com/Yunbin-Sun/Sestina"
 title: "Sestina: Web agent planning with reusable workflow templates and pre-execution validation"
 authors:
   - family-names: Sun

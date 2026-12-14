@@ -8,7 +8,7 @@ College of Information, Yunnan University of Chinese Medicine, Kunming 650500, C
 
 Corresponding author: Siqi Li
 
-[GitHub release v1.0.0](https://github.com/Yunbin-Sun/Sestina/releases/tag/v1.0.0) · [Zenodo archive, DOI 10.5281/zenodo.25176805](https://doi.org/10.5281/zenodo.25176805)
+[GitHub release v1.0.1](https://github.com/Yunbin-Sun/Sestina/releases/tag/v1.0.1) · [Zenodo, all versions, DOI 10.5281/zenodo.25176804](https://doi.org/10.5281/zenodo.25176804)
 
 Sestina binds public task inputs to workflow templates, falls back to model planning when needed, and checks where each action gets its values before execution. This repository contains the offline implementation and evidence for the MiniWoB++ and OpenApps study. The Python package and archived method identifier retain the name `tgvp`.
 
@@ -78,7 +78,7 @@ The verifier reproduces analyses from released records. It does not collect new 
 
 ## Citation
 
-Yunbin Sun, Siqi Li and Xinzhe Hou. *Sestina: Web agent planning with reusable workflow templates and pre-execution validation*. Version 1.0.0, Zenodo, 2026. [https://doi.org/10.5281/zenodo.25176805](https://doi.org/10.5281/zenodo.25176805). [CITATION.cff](CITATION.cff) provides machine-readable software citation metadata.
+Yunbin Sun, Siqi Li and Xinzhe Hou. *Sestina: Web agent planning with reusable workflow templates and pre-execution validation*. Version 1.0.1, Zenodo, 2026. All versions are listed under [https://doi.org/10.5281/zenodo.25176804](https://doi.org/10.5281/zenodo.25176804). [CITATION.cff](CITATION.cff) provides machine-readable software citation metadata.
 
 ## Licensing and reuse
 
