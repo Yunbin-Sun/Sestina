@@ -5,17 +5,17 @@ title: "Sestina: Web agent planning with reusable workflow templates and pre-exe
 authors:
   - family-names: Sun
     given-names: Yunbin
-    affiliation: "School of Information, Yunnan University of Chinese Medicine, Kunming 650500, China"
+    affiliation: "College of Information, Yunnan University of Chinese Medicine, Kunming 650500, China"
   - family-names: Li
     given-names: Siqi
-    affiliation: "School of Information, Yunnan University of Chinese Medicine, Kunming 650500, China"
+    affiliation: "College of Information, Yunnan University of Chinese Medicine, Kunming 650500, China"
   - family-names: Hou
     given-names: Xinzhe
-    affiliation: "School of Information, Yunnan University of Chinese Medicine, Kunming 650500, China"
+    affiliation: "College of Information, Yunnan University of Chinese Medicine, Kunming 650500, China"
 contact:
   - family-names: Li
     given-names: Siqi
-    affiliation: "School of Information, Yunnan University of Chinese Medicine, Kunming 650500, China"
+    affiliation: "College of Information, Yunnan University of Chinese Medicine, Kunming 650500, China"
 abstract: >-
   Sestina uses reusable workflow templates and pre-execution validation for
   web agent planning. This repository provides the offline implementation,

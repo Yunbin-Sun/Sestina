@@ -4,7 +4,7 @@
 
 Yunbin Sun, Siqi Li and Xinzhe Hou
 
-School of Information, Yunnan University of Chinese Medicine, Kunming 650500, China
+College of Information, Yunnan University of Chinese Medicine, Kunming 650500, China
 
 Corresponding author: Siqi Li
 
