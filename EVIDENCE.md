@@ -14,7 +14,7 @@ Run [the verifier](scripts/verify.py) from the repository root. It places each f
 | sestina_cb_v1.zip | [retrospective prediction](experiments/sestina_cb_v1/) | Checks time boundaries, folds, fitted parameters, out-of-fold results and paired contrasts. Refits the models and compares all saved results. |
 | sestina_holdout_audit_v1.zip | [held-out tasks and historical audit](experiments/sestina_holdout_audit_v1/) | Checks 150 retained screens and 450 retrieval decisions from saved scores. Recomputes seven tables from the historical attempt index. |
 | sestina_local_pilot_v2.zip | [local pilot](experiments/sestina_local_pilot_v2/) | Cross-checks 60 saved local generations on 30 starts against the recorded independent judgments and diagnostics. |
-| validator_semantics_v1.zip | [validator semantics](experiments/validator_semantics_v1/) | Replays accessible plans, runs controls and recomputes diagnostic and retrieval summaries. See the coverage details below. |
+| validator_semantics_v1.zip | [validator semantics](experiments/validator_semantics_v1/) | Rebuilds all 11,013 rows, runs controls and recomputes diagnostic and retrieval summaries. See the coverage details below. |
 
 ## Read the records
 
@@ -25,9 +25,26 @@ Run [the verifier](scripts/verify.py) from the repository root. It places each f
 
 ## Coverage of the semantic checks
 
-[The replay adapter](scripts/semantic_replay.py) runs the original evaluators on 8,893 rows. These comprise 8,269 equivalent rewrites, 504 strict substitutions and 120 local evaluations across two input modes. It compares each regenerated row with [paired.csv](experiments/validator_semantics_v1/results/paired.csv). The two modes reuse 60 generations.
+Run `python -B scripts/verify.py --semantics` with the pinned dependencies. The [adapter](scripts/semantic_replay.py) supplies the frozen study with historical inputs in memory. The output directory of the original semantic study is absent in the temporary copy during execution. The parent process compares all eight regenerated CSVs, including [paired.csv](experiments/validator_semantics_v1/results/paired.csv), against the reference files after the child process exits.
 
-The remaining 2,120 rows comprise 89 historical prefix cases, 2,020 table positions and 11 other wrong-source cases. Their raw source events are unavailable here. The verifier uses their saved diagnostics together with the regenerated-and-checked rows to recompute metrics, slices, transitions and stages across 11,013 rows. It also reconstructs controls and checkbox retrieval tables. Re-encoding screens requires external MiniLM weights. Rebuilding historical judgments from scratch requires the original event logs.
+| Evaluation group | Rows | Inputs |
+|---|---:|---|
+| Equivalent rewrites B1–B4 | 8,269 | Original plans and controlled transformations |
+| Strict substitutions S | 504 | Single-field source edits |
+| Local and sentence modes | 120 | Two evaluations per local generation |
+| Historical prefix cases | 89 | Order task goals, initial controls and first drafts |
+| Sestina table positions | 2,020 | 2,018 first drafts and two recorded absences |
+| Other methods' selected wrong-source cases | 11 | Table drafts selected by the historical audit |
+| **Total** | **11,013** | **Evaluation rows, with repeated underlying plans** |
+
+### Historical event extracts
+
+[historical_events.jsonl](fixtures/historical_events.jsonl) has one object per historical position. At export, the event reader checked every source digest and every available first-draft digest against [attempts.csv](experiments/sestina_holdout_audit_v1/natural/attempts.csv). The public check recomputes each draft digest, matches the source digest to the index and consumes each record once. The complete event streams are excluded, so the stream hashes remain provenance identifiers and cannot be recalculated from the extracts.
+
+- `source` is the relative benchmark record identifier. `source_hash` refers to the original event input. `raw` preserves the first draft exactly, including malformed plans. The two empty values represent positions without a draft.
+- Prefix records include the public goal, the first screen's controls and, where multiple attempts were possible, the selected attempt number. Table drafts reference shared [first screens](analysis/kbs_rev2/E2b_screens.json) by digest. The historical validation decision and issues serve as consistency checks on the original validator. The study reruns all three validator versions and derives diagnostic tables from the new evaluations.
+- The subset and historical labels come from the frozen audit. The independent source checks must agree with the archived judgments. The 11 selected cases cannot establish other methods' population error rates.
+- The export excludes request envelopes, billing and retry metadata, machine paths, process identifiers, later drafts and unrelated execution events. A new browser trial, full source inventory audit or MiniLM re-encoding remains outside this check. Retrieval uses saved features.
 
 ## Integrity
 

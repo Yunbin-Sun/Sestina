@@ -54,13 +54,7 @@ def reproduce(work):
             [p.name for p in (work / cb / "results").iterdir() if p.is_file()])
     run(work, "experiments/sestina_local_pilot_v2", "verify_outputs.py")
 
-    # Recreate the paths expected by the frozen study only inside the sandbox.
-    shutil.copytree(work / "core/src", work / "src")
-    shutil.copytree(work / "analysis/kbs_rev2",
-                    work / "paper_polished/sestina/analysis/kbs_rev2")
-    (work / "configs").mkdir()
-    shutil.copyfile(work / "fixtures/message_oracle.json",
-                    work / "configs/kbs-openapps-e1-12.json")
+    semantics(work)
     h = "experiments/sestina_holdout_audit_v1"
     run(work, h, "-m", "unittest", "test_evidence.Evidence.test_sample",
         "test_evidence.Evidence.test_scores_without_encoder",
@@ -72,18 +66,35 @@ def reproduce(work):
     compare(audit, work / h / "natural",
             ["coverage.csv", "summary.csv", "models.csv", "instances.csv",
              "panels.csv", "drafts.csv", "unresolved.csv"])
+
+
+def semantics(work):
+    # Recreate the paths expected by the frozen study only inside the sandbox.
+    shutil.copytree(work / "core/src", work / "src")
+    shutil.copytree(work / "analysis/kbs_rev2",
+                    work / "paper_polished/sestina/analysis/kbs_rev2")
+    (work / "configs").mkdir()
+    shutil.copyfile(work / "fixtures/message_oracle.json",
+                    work / "configs/kbs-openapps-e1-12.json")
     v = "experiments/validator_semantics_v1"
     run(work, v, "test_controls.py")
-    out = work / "retrieval"
-    out.mkdir()
-    run(work, v, "holdout.py", str(out))
-    compare(out, work / v / "results", ["checkbox_trace.csv", "retrieval.csv"])
+    # Withhold the eight reference CSVs from the study subprocess.
+    shutil.rmtree(work / v / "results")
     run(work, ".", str(ROOT / "scripts/semantic_replay.py"))
+    reference = ROOT / v / "results"
+    rebuilt = work / "diagnostics"
+    files = {p.name for p in reference.glob("*.csv")}
+    if len(files) != 8 or files != {p.name for p in rebuilt.iterdir()}:
+        raise ValueError("Unexpected semantic study output inventory")
+    compare(rebuilt, reference, sorted(files))
+    print("Rebuilt 11,013 rows including 2 no-draft positions. All 8 CSVs match byte for byte.", flush=True)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--quick", action="store_true", help="Integrity and core tests only")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--semantics", action="store_true", help="Rebuild all eight semantic study CSVs")
+    mode.add_argument("--quick", action="store_true", help="Integrity and core tests only")
     args = parser.parse_args()
     if not __debug__ or sys.version_info < (3, 11):
         raise SystemExit("Use Python 3.11+ with assertions enabled.")
@@ -93,6 +104,9 @@ def main():
         for name in ("core", "analysis", "experiments", "fixtures"):
             shutil.copytree(ROOT / name, work / name,
                             ignore=shutil.ignore_patterns("__pycache__", ".DS_Store", "*.pyc"))
+        if args.semantics:
+            semantics(work)
+            return
         run(work, "core", "verify_release.py")
         run(work, "core", "-m", "unittest", "discover", "-s", "tests")
         if not args.quick:

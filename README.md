@@ -26,6 +26,18 @@ python3.11 -m venv .venv
 
 The last line on success is `PASS: all public offline checks`. The verifier copies materials into a temporary directory and compares regenerated files with the archived versions. Allow at least 500 MB of temporary disk space. The reference environment uses CPython 3.11.16 on macOS. Different numerical libraries can produce last-digit differences in fitted models. If a comparison fails, inspect the reported output and dependency versions before changing any recorded values.
 
+## Reproduce the validator study
+
+To run just this study after installing the dependencies, use
+
+```sh
+.venv/bin/python -B scripts/verify.py --semantics
+```
+
+The study regenerates all **11,013 evaluation rows** from distributed inputs, including 2,120 [historical event extracts](fixtures/historical_events.jsonl). Two positions produced no first draft and remain in the denominator. Multiple evaluations can reuse one generation.
+
+The verifier removes the eight target CSVs from the temporary working copy before running the frozen study. It then checks the regenerated paired records, metrics, slices, transitions, stages, controls and two retrieval tables against the archived files byte for byte. Neither the original event directories nor a model download is needed. See [coverage and provenance](EVIDENCE.md#coverage-of-the-semantic-checks).
+
 ## Try a structural score
 
 Two identical delivered plans and two missing deliveries occupy four scheduled positions. Each missing delivery gets its own class. The resulting entropy is 1.5 bits.
@@ -50,7 +62,7 @@ This example illustrates the scoring rule. For experimental results see the [rep
 - [Analysis](analysis/) contains paired replay records, structural evidence, sensitivity analyses and saved browser traces.
 - [Experiments](experiments/) contains the controlled substitutions, prediction study, held-out tasks, local model pilot and semantic checks. Some frozen reports and protocols are in Chinese. The [English evidence guide](EVIDENCE.md) maps every package to its inputs, checks and limitations.
 
-The verifier reproduces analyses from released records. It does not collect new trials. Original service logs, billing records, live applications and external weights are excluded. Some historical scripts describe the original collection environment and require those resources. Use the root verifier for the supported offline workflow.
+The verifier reproduces analyses from released records. It does not collect new trials. Full service logs, billing records, live applications and external weights are excluded. Some historical scripts describe the original collection environment and require those resources. Use the root verifier for the supported offline workflow.
 
 ## Attribution and reuse
 
