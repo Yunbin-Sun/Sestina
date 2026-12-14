@@ -1,0 +1,21 @@
+cff-version: "1.2.0"
+message: "Please cite this software and identify the revision used for your analysis."
+type: software
+title: "Sestina: Web agent planning with reusable workflow templates and pre-execution validation"
+authors:
+  - family-names: Sun
+    given-names: Yunbin
+  - family-names: Li
+    given-names: Siqi
+contact:
+  - family-names: Li
+    given-names: Siqi
+abstract: >-
+  Sestina uses reusable workflow templates and pre-execution validation for
+  web agent planning. This repository provides the offline implementation,
+  evaluation records and verification scripts for MiniWoB++ and OpenApps.
+keywords:
+  - web agents
+  - workflow templates
+  - plan validation
+  - plan structure entropy

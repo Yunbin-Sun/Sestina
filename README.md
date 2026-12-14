@@ -64,8 +64,12 @@ This example illustrates the scoring rule. For experimental results see the [rep
 
 The verifier reproduces analyses from released records. It does not collect new trials. Full service logs, billing records, live applications and external weights are excluded. Some historical scripts describe the original collection environment and require those resources. Use the root verifier for the supported offline workflow.
 
-## Attribution and reuse
+## Citation
 
-The [MIT license](core/LICENSE) applies to the core software and accompanying documentation. The experimental records, benchmark content, model outputs and third-party materials are separate from that grant. Respect applicable upstream terms. No blanket license is granted here for the data.
+Yunbin Sun and Siqi Li. *Sestina: Web agent planning with reusable workflow templates and pre-execution validation*. Cite the specific revision or archive used for your analysis. [CITATION.cff](CITATION.cff) provides machine-readable software citation metadata.
 
-For attribution, cite Yunbin Sun and Siqi Li, *Sestina: Web agent planning with reusable workflow templates and pre-execution validation*, and identify the exact revision or archive used.
+## Licensing and reuse
+
+- [LICENSE](LICENSE) covers original Sestina software, including the offline verification scripts, and its accompanying software documentation under MIT.
+- [DATA_LICENSE.md](DATA_LICENSE.md) describes the separate terms for research records, experimental fixtures and model outputs. There is no single license for all data in this repository.
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) records the upstream credits and terms for OpenApps, SkillWeaver and MiniWoB++. Covered OpenApps material carries a noncommercial restriction under CC BY-NC 4.0.
