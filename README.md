@@ -2,7 +2,11 @@
 
 **Web agent planning with reusable workflow templates and pre-execution validation**
 
-Yunbin Sun and Siqi Li
+Yunbin Sun, Siqi Li and Xinzhe Hou
+
+School of Information, Yunnan University of Chinese Medicine, Kunming 650500, China
+
+Corresponding author: Siqi Li
 
 [GitHub release v1.0.0](https://github.com/Yunbin-Sun/Sestina/releases/tag/v1.0.0) · [Zenodo archive, DOI 10.5281/zenodo.25176805](https://doi.org/10.5281/zenodo.25176805)
 
@@ -66,9 +70,15 @@ This example illustrates the scoring rule. For experimental results see the [rep
 
 The verifier reproduces analyses from released records. It does not collect new trials. Full service logs, billing records, live applications and external weights are excluded. Some historical scripts describe the original collection environment and require those resources. Use the root verifier for the supported offline workflow.
 
+## Author contributions
+
+- **Yunbin Sun** developed the concept, designed and implemented Sestina, conducted the experiments, analyzed the results, prepared the figures and wrote the original draft.
+- **Siqi Li** developed the mathematical model and designed Plan Structure Entropy (PSE), supervised the research and reviewed and edited the manuscript.
+- **Xinzhe Hou** verified the experimental results.
+
 ## Citation
 
-Yunbin Sun and Siqi Li. *Sestina: Web agent planning with reusable workflow templates and pre-execution validation*. Version 1.0.0, Zenodo, 2026. [https://doi.org/10.5281/zenodo.25176805](https://doi.org/10.5281/zenodo.25176805). [CITATION.cff](CITATION.cff) provides machine-readable software citation metadata.
+Yunbin Sun, Siqi Li and Xinzhe Hou. *Sestina: Web agent planning with reusable workflow templates and pre-execution validation*. Version 1.0.0, Zenodo, 2026. [https://doi.org/10.5281/zenodo.25176805](https://doi.org/10.5281/zenodo.25176805). [CITATION.cff](CITATION.cff) provides machine-readable software citation metadata.
 
 ## Licensing and reuse
 
