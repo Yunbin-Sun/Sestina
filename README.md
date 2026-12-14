@@ -4,6 +4,8 @@
 
 Yunbin Sun and Siqi Li
 
+[GitHub release v1.0.0](https://github.com/Yunbin-Sun/Sestina/releases/tag/v1.0.0) · [Zenodo archive, DOI 10.5281/zenodo.25176805](https://doi.org/10.5281/zenodo.25176805)
+
 Sestina binds public task inputs to workflow templates, falls back to model planning when needed, and checks where each action gets its values before execution. This repository contains the offline implementation and evidence for the MiniWoB++ and OpenApps study. The Python package and archived method identifier retain the name `tgvp`.
 
 [Planning code](core/src/tgvp/) · [Prompts and validation](core/docs/prompts_and_rules.md) · [Evidence guide](EVIDENCE.md) · [Offline verifier](scripts/verify.py)
@@ -66,7 +68,7 @@ The verifier reproduces analyses from released records. It does not collect new 
 
 ## Citation
 
-Yunbin Sun and Siqi Li. *Sestina: Web agent planning with reusable workflow templates and pre-execution validation*. Cite the specific revision or archive used for your analysis. [CITATION.cff](CITATION.cff) provides machine-readable software citation metadata.
+Yunbin Sun and Siqi Li. *Sestina: Web agent planning with reusable workflow templates and pre-execution validation*. Version 1.0.0, Zenodo, 2026. [https://doi.org/10.5281/zenodo.25176805](https://doi.org/10.5281/zenodo.25176805). [CITATION.cff](CITATION.cff) provides machine-readable software citation metadata.
 
 ## Licensing and reuse
 
