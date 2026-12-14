@@ -1,0 +1,13 @@
+{
+  "title": "Sestina: Web agent planning with reusable workflow templates and pre-execution validation",
+  "creators": [
+    {"name": "Sun, Yunbin", "affiliation": "School of Information, Yunnan University of Chinese Medicine, Kunming, China"},
+    {"name": "Li, Siqi", "affiliation": "School of Information, Yunnan University of Chinese Medicine, Kunming, China"}
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-closed",
+  "language": "eng",
+  "keywords": ["web agents", "workflow templates", "plan validation", "plan structure entropy", "reproducibility"],
+  "description": "<p>Sestina uses reusable workflow templates and pre-execution validation for web agent planning. This archive contains the offline implementation, experimental records and reproduction scripts for MiniWoB++ and OpenApps. The validator study rebuilds 11,013 evaluation rows, including two positions with no draft. See README.md and EVIDENCE.md for commands and coverage.</p><p>The files are publicly accessible and have mixed reuse terms. Original Sestina software and its accompanying documentation are MIT licensed. OpenApps material is subject to CC BY-NC 4.0. There is no blanket license for all research records or model outputs. See LICENSE, DATA_LICENSE.md and THIRD_PARTY_NOTICES.md for the terms applicable to individual components.</p>"
+}
